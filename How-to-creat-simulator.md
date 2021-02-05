@@ -16,3 +16,5 @@ simulator3 = STEPS(is_default=False, log_file="demo.log")
 # create a non-default simulator, and disable all logs
 simulator4 = STEPS(is_default=False, log_file="blackhole") 
 ```
+
+STEPS can creat multiple simulators in a single process. This is quite helpful if you want to manipulate data in different simulators and compare the two cases.
