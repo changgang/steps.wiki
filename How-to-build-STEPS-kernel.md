@@ -15,8 +15,8 @@ The compiler must support C++14. GCC of verion 4.9 or higher is recommended.
 Follow guides of your OS, use package manager to install gcc and g++ with the latest version.
 ## Windows system
 MinGW-64 is suggested on Windows system. Use 64-bit version!  
-> Go to *[MinGW-64 official website](http://mingw-w64.org/)* and redirect to *[MinGW-64 sourceforge page](https://sourceforge.net/projects/mingw-w64/)*.
-> Go to files and scroll down to find the installer of the latest version named "x86_64-posix-seh".
+> Go to *[MinGW-64 official website](http://mingw-w64.org/)* and redirect to *[MinGW-64 sourceforge page](https://sourceforge.net/projects/mingw-w64/)*.  
+> Go to files and scroll down to find the installer of the latest version named "x86_64-posix-seh".  
 > Unpack the downloded 7z file to any folder, remember the folder location.
 
 # Configure CB toolchain  
@@ -47,7 +47,7 @@ Start CB and configure its toolchain exectuable. If you use Windows system, the 
 
 # Build STEPS in shell mode (Linux)
 To build in Linux shell mode, you can simply run the code/linux_make.sh script in the STEPS source. Before you run the script, install cbp2make first.  
-1. Download and install the cbp2make from *[sourceforge page](https://sourceforge.net/projects/cbp2make/)*. Remember to add x mode to the cbp2make file to make executable.  
+1. Download and install the cbp2make from *[sourceforge page](https://sourceforge.net/projects/cbp2make/)*. Remember to add x mode to the cbp2make file to make it executable.  
 2. Add x mode to the linux_make.sh file to make it executable.  
 3. Run linux_make.sh.
 
