@@ -1,1 +1,1 @@
-[[How to build STEPS kernel]](How-to-build-STEPS-kernel)
+[How to build STEPS kernel](How-to-build-STEPS-kernel)
