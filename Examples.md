@@ -1,1 +1,1 @@
-* [Dynamic simulation codes for IEEE 9-bus model](https://github.com/changgang/steps/wiki/IEEE-9-bus)
+* [Dynamic simulation codes for IEEE 9-bus model](https://github.com/changgang/steps/wiki/IEEE-9-bus#Dynamic-simulation)
