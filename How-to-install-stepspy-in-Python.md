@@ -13,7 +13,7 @@ You have 2 options to install stepspy:
 2. Go to steps source codes, and go find the stepspy module at python/stepspy-current/stepspy. Just copy the codes to folder _site-packages_ of Python.
 
 # Install dynamic library
-Once you finish building STEPS kernel following the standard procedure, you can find a file named _libsteps.dll_ or _libsteps.so__ in folder build/bin/release/. Copy the dynamic library to the stepspy module folder stepspy/libsteps/.
+Once you finish building STEPS kernel following the standard procedure, you can find a file named _libsteps.dll_ or _libsteps.so__ in folder build/bin/release/. Copy the dynamic library to the stepspy module folder stepspy/libsteps/. For example, if you are using Windows system and the site-packages folder is located at C:/Python/Lib/site-packages, then copy the libsteps.dll to C:/Python/Lib/site-packages/stepspy/libsteps/.
 
 # Test stepspy
 To test if stepspy is properly installed or not, simply try the following codes in Python:
