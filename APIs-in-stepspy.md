@@ -19,7 +19,9 @@ Description: Set toolkit log file. The default mode is to write to new file.
 Args:  
 > (1) log_file: string, target log file name. If no file is set (""), the log will be exported to stdout.  
 > (2) log_file_append_mode: boolean, log file append mode. True for writting to new file, False for appending to existing file. Default is False.  
+
 Rets: N/A  
+
 Example: N/A  
 ```python
 ```
@@ -29,7 +31,9 @@ Format: set_parallel_thread_number(num=1)
 Description: Set parallel thread number for parallel simulation.  
 Args:  
 > (1) num: integer, parallel thread number. If num=1, serial simulation is used. num should be < number of CPU physical cores.  
+
 Rets: N/A  
+
 Example: N/A  
 ```python
 ```
@@ -38,8 +42,10 @@ Example: N/A
 Format: get_parallel_thread_number()  
 Description: Set parallel thread number for parallel simulation.  
 Args: N/A  
+
 Rets:  
 > (1) parallel thread number, integer  
+
 Example: N/A  
 ```python
 ```
@@ -49,8 +55,10 @@ Format: set_dynamic_model_database_capacity(cap=10000000)
 Description: Set capacity of dynamic model database. If the capacity is not enough, dynamic data cannot be successfully loaded.  
 Args:  
 > (1) cap: integer, database capacity, in bytes.  
+
 Rets:  
 > (1) N/A  
+
 Example: N/A  
 ```python
 ```
@@ -59,8 +67,10 @@ Example: N/A
 Format: get_dynamic_model_database_capacity()  
 Description: Get capacity of dynamic model database.  
 Args: N/A  
+
 Rets:  
 > (1) database capacity in bytes, integer  
+
 Example: N/A  
 ```python
 ```
@@ -69,7 +79,9 @@ Example: N/A
 Format: clear_toolkit()  
 Description: Clear all data in the toolkit.  
 Args: N/A  
+
 Rets: N/A  
+
 Example: N/A  
 ```python
 ```
@@ -79,8 +91,10 @@ Format: get_toolkit_float_data(dataname)
 Description: Get toolkit general float data.  
 Args:  
 > (1) dataname: String of variable name.  
+
 Rets:  
 > (1) Value of the variable. 0 if the variable name is invalid.  
+
 Example: N/A  
 ```python
 ```
@@ -91,7 +105,9 @@ Description: Set toolkit general float data.
 Args:  
 > (1) dataname: String of variable name.  
 > (2) value: Value to set.  
+
 Rets: N/A  
+
 Example: N/A  
 ```python
 ```
@@ -100,8 +116,10 @@ Example: N/A
 Format: get_system_base_power_in_MVA()  
 Description: Get toolkit system base power.  
 Args: N/A  
+
 Rets:  
 > (1) System base power in MVA.  
+
 Example: N/A  
 ```python
 ```
@@ -111,7 +129,9 @@ Format: set_system_base_power_in_MVA(sbase)
 Description: Set toolkit system base power.  
 Args:  
 > (1) sbase: System base power in MVA.  
+
 Rets: N/A  
+
 Example: N/A  
 ```python
 ```
@@ -121,8 +141,10 @@ Format: get_toolkit_string_data(dataname)
 Description: Get toolkit general string variable.  
 Args:  
 > (1) dataname: String of variable name.  
+
 Rets:  
 > (1) String to variable.  
+
 Example: N/A  
 ```python
 ```
@@ -133,7 +155,9 @@ Description: Set toolkit general string variable.
 Args:  
 > (1) dataname: String of variable name.  
 > (2) value: String to set.  
+
 Rets: N/A  
+
 Example: N/A  
 ```python
 ```
@@ -142,8 +166,10 @@ Example: N/A
 Format: get_case_information()  
 Description: Get case information string.  
 Args: N/A  
+
 Rets:  
 > (1) String of case information.  
+
 Example: N/A  
 ```python
 ```
@@ -152,8 +178,10 @@ Example: N/A
 Format: get_case_additional_information()  
 Description: Get case additional information string.  
 Args: N/A  
+
 Rets:  
 > (1) String of case additional information.  
+
 Example: N/A  
 ```python
 ```
@@ -163,7 +191,9 @@ Format: set_case_information(value)
 Description: Set case information.  
 Args:  
 > (1) value: String of case information.  
+
 Rets: N/A  
+
 Example: N/A  
 ```python
 ```
@@ -173,7 +203,9 @@ Format: set_case_additional_information(value)
 Description: Set case additional information string.  
 Args:  
 > (1) value: String of case additional information.  
+
 Rets: N/A  
+
 Example: N/A  
 ```python
 ```
@@ -183,8 +215,10 @@ Format: get_toolkit_bool_data(dataname)
 Description: Get toolkit general boolean data.  
 Args:  
 > (1) dataname: String of variable name.  
+
 Rets:  
 > (1) Boolean value of given dataname. If data name is invalid, False is returned.  
+
 Example: N/A  
 ```python
 ```
@@ -195,7 +229,9 @@ Description: Set toolkit general boolean data.
 Args:  
 > (1) dataname: String of variable name.  
 > (2) value: Boolean value.  
+
 Rets: N/A  
+
 Example: N/A  
 ```python
 ```
@@ -204,8 +240,10 @@ Example: N/A
 Format: get_toolkit_detailed_log_logic()  
 Description: Get toolkit detailed log logic.  
 Args: N/A  
+
 Rets:  
 > (1) Boolean value of the detailed log logic. True if detailed log is enabled, False if otherwise.  
+
 Example: N/A  
 ```python
 ```
@@ -215,7 +253,9 @@ Format: set_toolkit_detailed_log_logic(logic)
 Description: Set toolkit detailed log logic.  
 Args:  
 > (1) logic: True to enable detailed log, False to disable detailed log.  
+
 Rets: N/A  
+
 Example: N/A  
 ```python
 ```
@@ -224,8 +264,10 @@ Example: N/A
 Format: get_allowed_maximum_bus_number()  
 Description: Get allowed maximum bus number.  
 Args: N/A  
+
 Rets:  
 > (1) Allowed maximum bus number.  
+
 Example: N/A  
 ```python
 ```
@@ -235,7 +277,9 @@ Format: set_allowed_maximum_bus_number(max_bus_number)
 Description: Set allowed maximum bus number. All buses in the database should be less than the give max bus number.  
 Args:  
 > (1) max_bus_number: Allowed maximum bus number.  
+
 Rets: N/A  
+
 Example: N/A  
 ```python
 ```
@@ -244,8 +288,10 @@ Example: N/A
 Format: get_bus_capacity()  
 Description: Get capacity for storing buses in database.  
 Args: N/A  
+
 Rets:  
 > (1) Maximum number of buses that can be stored in the database.  
+
 Example: N/A  
 ```python
 ```
@@ -254,8 +300,10 @@ Example: N/A
 Format: get_generator_capacity()  
 Description: Get capacity for storing generators in database.  
 Args: N/A  
+
 Rets:  
 > (1) Maximum number of generators that can be stored in the database.  
+
 Example: N/A  
 ```python
 ```
@@ -264,8 +312,10 @@ Example: N/A
 Format: get_wt_generator_capacity()  
 Description: Get capacity for storing wind turbine generators in database.  
 Args: N/A  
+
 Rets:  
 > (1) Maximum number of wind turbine generators that can be stored in the database.  
+
 Example: N/A  
 ```python
 ```
@@ -274,8 +324,10 @@ Example: N/A
 Format: get_pv_unit_capacity()  
 Description: Get capacity for storing PV units in database.  
 Args: N/A  
+
 Rets:  
 > (1) Maximum number of PV units that can be stored in the database.  
+
 Example: N/A  
 ```python
 ```
@@ -284,8 +336,10 @@ Example: N/A
 Format: get_load_capacity()  
 Description: Get capacity for storing loads in database.  
 Args: N/A  
+
 Rets:  
 > (1) Maximum number of loads that can be stored in the database.  
+
 Example: N/A  
 ```python
 ```
@@ -294,8 +348,10 @@ Example: N/A
 Format: get_fixed_shunt_capacity()  
 Description: Get capacity for storing fixed shunts in database.  
 Args: N/A  
+
 Rets:  
 > (1) Maximum number of fixed shunts that can be stored in the database.  
+
 Example: N/A  
 ```python
 ```
@@ -304,8 +360,10 @@ Example: N/A
 Format: get_line_capacity()  
 Description: Get capacity for storing transmission lines in database.  
 Args: N/A  
+
 Rets:  
 > (1) Maximum number of transmission lines that can be stored in the database.  
+
 Example: N/A  
 ```python
 ```
@@ -314,8 +372,10 @@ Example: N/A
 Format: get_transformer_capacity()  
 Description: Get capacity for storing transformers in database.  
 Args: N/A  
+
 Rets:  
 > (1) Maximum number of transformers that can be stored in the database.  
+
 Example: N/A  
 ```python
 ```
@@ -324,8 +384,10 @@ Example: N/A
 Format: get_hvdc_capacity()  
 Description: Get capacity for storing HVDC links in database.  
 Args: N/A  
+
 Rets:  
 > (1) Maximum number of HVDC links that can be stored in the database.  
+
 Example: N/A  
 ```python
 ```
@@ -334,8 +396,10 @@ Example: N/A
 Format: get_equivalent_device_capacity()  
 Description: Get capacity for storing equivalent devices in database.  
 Args: N/A  
+
 Rets:  
 > (1) Maximum number of equivalent devices that can be stored in the database.  
+
 Example: N/A  
 ```python
 ```
@@ -344,8 +408,10 @@ Example: N/A
 Format: get_energy_storage_capacity()  
 Description: Get capacity for storing energy storages in database.  
 Args: N/A  
+
 Rets:  
 > (1) Maximum number of energy storages that can be stored in the database.  
+
 Example: N/A  
 ```python
 ```
@@ -354,8 +420,10 @@ Example: N/A
 Format: get_area_capacity()  
 Description: Get capacity for storing areas in database.  
 Args: N/A  
+
 Rets:  
 > (1) Maximum number of areas that can be stored in the database.  
+
 Example: N/A  
 ```python
 ```
@@ -364,8 +432,10 @@ Example: N/A
 Format: get_zone_capacity()  
 Description: Get capacity for storing zones in database.  
 Args: N/A  
+
 Rets:  
 > (1) Maximum number of zones that can be stored in the database.  
+
 Example: N/A  
 ```python
 ```
@@ -374,8 +444,10 @@ Example: N/A
 Format: get_owner_capacity()  
 Description: Get capacity for storing owners in database.  
 Args: N/A  
+
 Rets:  
 > (1) Maximum number of owners that can be stored in the database.  
+
 Example: N/A  
 ```python
 ```
@@ -385,9 +457,11 @@ Format: set_bus_capacity(capacity)
 Description: Set capacity for storing buses in database.  
 Args:  
 > (1) capacity: Maximum number of buses that can be stored in the database.  
+
 Rets: N/A  
 > Tips:  
 > This function SHOULD be called before adding devices to the database.  
+
 Example: N/A  
 ```python
 ```
@@ -397,9 +471,11 @@ Format: set_generator_capacity(capacity)
 Description: Set capacity for storing generators in database.  
 Args:  
 > (1) capacity: Maximum number of generators that can be stored in the database.  
+
 Rets: N/A  
 > Tips:  
 > This function SHOULD be called before adding devices to the database.  
+
 Example: N/A  
 ```python
 ```
@@ -409,9 +485,11 @@ Format: set_wt_generator_capacity(capacity)
 Description: Set capacity for storing wind turbine generators in database.  
 Args:  
 > (1) capacity: Maximum number of wind turbine generators that can be stored in the database.  
+
 Rets: N/A  
 > Tips:  
 > This function SHOULD be called before adding devices to the database.  
+
 Example: N/A  
 ```python
 ```
@@ -421,9 +499,11 @@ Format: set_pv_unit_capacity(capacity)
 Description: Set capacity for storing PV units in database.  
 Args:  
 > (1) capacity: Maximum number of PV units that can be stored in the database.  
+
 Rets: N/A  
 > Tips:  
 > This function SHOULD be called before adding devices to the database.  
+
 Example: N/A  
 ```python
 ```
@@ -433,9 +513,11 @@ Format: set_load_capacity(capacity)
 Description: Set capacity for storing loads in database.  
 Args:  
 > (1) capacity: Maximum number of loads that can be stored in the database.  
+
 Rets: N/A  
 > Tips:  
 > This function SHOULD be called before adding devices to the database.  
+
 Example: N/A  
 ```python
 ```
@@ -445,9 +527,11 @@ Format: set_fixed_shunt_capacity(capacity)
 Description: Set capacity for storing fixed shunts in database.  
 Args:  
 > (1) capacity: Maximum number of fixed shunts that can be stored in the database.  
+
 Rets: N/A  
 > Tips:  
 > This function SHOULD be called before adding devices to the database.  
+
 Example: N/A  
 ```python
 ```
@@ -457,9 +541,11 @@ Format: set_line_capacity(capacity)
 Description: Set capacity for storing transmission lines in database.  
 Args:  
 > (1) capacity: Maximum number of transmission lines that can be stored in the database.  
+
 Rets: N/A  
 > Tips:  
 > This function SHOULD be called before adding devices to the database.  
+
 Example: N/A  
 ```python
 ```
@@ -469,9 +555,11 @@ Format: set_transformer_capacity(capacity)
 Description: Set capacity for storing transformers in database.  
 Args:  
 > (1) capacity: Maximum number of transformers that can be stored in the database.  
+
 Rets: N/A  
 > Tips:  
 > This function SHOULD be called before adding devices to the database.  
+
 Example: N/A  
 ```python
 ```
@@ -481,9 +569,11 @@ Format: set_hvdc_capacity(capacity)
 Description: Set capacity for storing HVDC links in database.  
 Args:  
 > (1) capacity: Maximum number of HVDC links that can be stored in the database.  
+
 Rets: N/A  
 > Tips:  
 > This function SHOULD be called before adding devices to the database.  
+
 Example: N/A  
 ```python
 ```
@@ -493,9 +583,11 @@ Format: set_equivalent_device_capacity(capacity)
 Description: Set capacity for storing equivalent devices in database.  
 Args:  
 > (1) capacity: Maximum number of equivalent devices that can be stored in the database.  
+
 Rets: N/A  
 > Tips:  
 > This function SHOULD be called before adding devices to the database.  
+
 Example: N/A  
 ```python
 ```
@@ -505,9 +597,11 @@ Format: set_energy_storage_capacity(capacity)
 Description: Set capacity for storing energy storages in database.  
 Args:  
 > (1) capacity: Maximum number of energy storages that can be stored in the database.  
+
 Rets: N/A  
 > Tips:  
 > This function SHOULD be called before adding devices to the database.  
+
 Example: N/A  
 ```python
 ```
@@ -517,9 +611,11 @@ Format: set_area_capacity(capacity)
 Description: Set capacity for storing areas in database.  
 Args:  
 > (1) capacity: Maximum number of areas that can be stored in the database.  
+
 Rets: N/A  
 > Tips:  
 > This function SHOULD be called before adding devices to the database.  
+
 Example: N/A  
 ```python
 ```
@@ -529,9 +625,11 @@ Format: set_zone_capacity(capacity)
 Description: Set capacity for storing zones in database.  
 Args:  
 > (1) capacity: Maximum number of zones that can be stored in the database.  
+
 Rets: N/A  
 > Tips:  
 > This function SHOULD be called before adding devices to the database.  
+
 Example: N/A  
 ```python
 ```
@@ -541,9 +639,11 @@ Format: set_owner_capacity(capacity)
 Description: Set capacity for storing owners in database.  
 Args:  
 > (1) capacity: Maximum number of owners that can be stored in the database.  
+
 Rets: N/A  
 > Tips:  
 > This function SHOULD be called before adding devices to the database.  
+
 Example: N/A  
 ```python
 ```
@@ -554,7 +654,9 @@ Description: Load powerflow data from file.
 Args:  
 > (1) file: string, source powerflow file name.  
 > (2) ftype: string, powerflow data format.  
+
 Rets: N/A  
+
 Example: N/A  
 ```python
 ```
@@ -568,7 +670,9 @@ Args:
 > (3) export_zero_line: boolean, logic of whether exporting zero impedance lines. True for export, False for not export.  
 > (4) export_out_of_service_bus: boolean, logic of whether exporting out-of-service buses. True for export, False for not export.  
 > (5) export_mode: integer, export mode (0,1,2,3). 0 for exporting data as import, 1 for exporting data ordered by bus number in ascending order, 2 for exporting data ordered by bus name in ascending order, 3 for exporting buses in the order of generator, load, hvdc buses.  
+
 Rets: N/A  
+
 Example: N/A  
 ```python
 ```
@@ -579,7 +683,9 @@ Description: Load powerflow result from file.
 Args:  
 > (1) file: string, source powerflow result file name.  
 > (2) ftype: string, powerflow result data format.  
+
 Rets: N/A  
+
 Example: N/A  
 ```python
 ```
@@ -590,7 +696,9 @@ Description: Load dynamic data from file.
 Args:  
 > (1) file: string, source dynamic data file name.  
 > (2) ftype: string, dynamic data format.  
+
 Rets: N/A  
+
 Example: N/A  
 ```python
 ```
@@ -601,7 +709,9 @@ Description: Save dynamic data to file.
 Args:  
 > (1) file: string, target dynamic data file name.  
 > (2) ftype: string, dynamic data format.  
+
 Rets: N/A  
+
 Example: N/A  
 ```python
 ```
@@ -610,7 +720,9 @@ Example: N/A
 Format: check_powerflow_data()  
 Description: Check powerflow data. If any inappropriate data is set, report will be sent to log file.  
 Args: N/A  
+
 Rets: N/A  
+
 Example: N/A  
 ```python
 ```
@@ -619,7 +731,9 @@ Example: N/A
 Format: check_dynamic_data()  
 Description: Check dynamic model data. If any inappropriate data is set, report will be sent to log file.  
 Args: N/A  
+
 Rets: N/A  
+
 Example: N/A  
 ```python
 ```
@@ -628,7 +742,9 @@ Example: N/A
 Format: check_missing_models()  
 Description: Check missing models. If any compulsory models are missing, report will be sent to log file.  
 Args: N/A  
+
 Rets: N/A  
+
 Example: N/A  
 ```python
 ```
@@ -637,7 +753,9 @@ Example: N/A
 Format: check_least_dynamic_time_constants()  
 Description: Check the least dynamic time constants. Report of the first least time constants in models will be sent to log file. The dynamic simulation time step should be < one fourth of the least time constant.  
 Args: N/A  
+
 Rets: N/A  
+
 Example: N/A  
 ```python
 ```
@@ -646,7 +764,9 @@ Example: N/A
 Format: check_network_connectivity(remove_void_islands=False)  
 Description: Check network connectivity.  
 Args: N/A  
+
 Rets: N/A  
+
 Example: N/A  
 ```python
 ```
@@ -658,7 +778,9 @@ Args:
 > (1) busnumber: Bus number.  
 > (2) busname: String of bus name.  
 > (3) basevoltage: Base voltage in kV.  
+
 Rets: N/A  
+
 Example: N/A  
 ```python
 ```
@@ -668,7 +790,9 @@ Format: add_generator(generator)
 Description: Add new generator with device id.  
 Args:  
 > (1) generator: Tuple device id in format of (bus, ickt).  
+
 Rets: N/A  
+
 Example: N/A  
 ```python
 ```
@@ -678,7 +802,9 @@ Format: add_wt_generator(generator)
 Description: Add new wind turbine generator with device id.  
 Args:  
 > (1) generator: Tuple device id in format of (bus, ickt).  
+
 Rets: N/A  
+
 Example: N/A  
 ```python
 ```
@@ -688,7 +814,9 @@ Format: add_pv_unit(unit)
 Description: Add new PV unit with device id.  
 Args:  
 > (1) unit: Tuple device id in format of (bus, ickt).  
+
 Rets: N/A  
+
 Example: N/A  
 ```python
 ```
@@ -698,7 +826,9 @@ Format: add_load(load)
 Description: Add new load with device id.  
 Args:  
 > (1) load: Tuple device id in format of (bus, ickt).  
+
 Rets: N/A  
+
 Example: N/A  
 ```python
 ```
@@ -708,7 +838,9 @@ Format: add_fixed_shunt(shunt)
 Description: Add new fixed shunt with device id.  
 Args:  
 > (1) shunt: Tuple device id in format of (bus, ickt).  
+
 Rets: N/A  
+
 Example: N/A  
 ```python
 ```
@@ -718,7 +850,9 @@ Format: add_line(line)
 Description: Add new transmission line with device id.  
 Args:  
 > (1) line: Tuple device id in format of (ibus, jbus, ickt).  
+
 Rets: N/A  
+
 Example: N/A  
 ```python
 ```
@@ -728,7 +862,9 @@ Format: add_hvdc(hvdc)
 Description: Add new HVDC link with device id.  
 Args:  
 > (1) hvdc: Tuple device id in format of (ibus, jbus, ickt).  
+
 Rets: N/A  
+
 Example: N/A  
 ```python
 ```
@@ -738,9 +874,11 @@ Format: add_transformer(transformer)
 Description: Add new transformer with device id.  
 Args:  
 > (1) transformer: Tuple device id in format of (ibus, jbus, ickt) or (ibus, jbus, kbus, ickt).  
+
 Rets: N/A  
 > Tips:  
 > kbus can be omitted if kbus=0, a.k.a., (ibus, jbus, 0, ickt) can be simplified as (ibus, jbus, ickt).  
+
 Example: N/A  
 ```python
 ```
@@ -750,7 +888,9 @@ Format: add_equivalent_device(device)
 Description: Add new equivalent device with device id.  
 Args:  
 > (1) device: Tuple device id in format of (bus, ickt).  
+
 Rets: N/A  
+
 Example: N/A  
 ```python
 ```
@@ -760,7 +900,9 @@ Format: add_energy_storage(storage)
 Description: Add new energy storage with device id.  
 Args:  
 > (1) storage: Tuple device id in format of (bus, ickt).  
+
 Rets: N/A  
+
 Example: N/A  
 ```python
 ```
@@ -771,7 +913,9 @@ Description: Add new area with area number and area name.
 Args:  
 > (1) areanumber: Area number.  
 > (2) areaname: String of area name.  
+
 Rets: N/A  
+
 Example: N/A  
 ```python
 ```
@@ -782,7 +926,9 @@ Description: Add new zone with zone number and zone name.
 Args:  
 > (1) zonenumber: Zone number.  
 > (2) zonename: String of zone name.  
+
 Rets: N/A  
+
 Example: N/A  
 ```python
 ```
@@ -793,7 +939,9 @@ Description: Add new owner with owner number and owner name.
 Args:  
 > (1) ownernumber: Owner number.  
 > (2) ownername: String of owner name.  
+
 Rets: N/A  
+
 Example: N/A  
 ```python
 ```
@@ -803,7 +951,9 @@ Format: remove_bus(busnumber)
 Description: Remove bus of bus number.  
 Args:  
 > (1) busnumber: Bus number.  
+
 Rets: N/A  
+
 Example: N/A  
 ```python
 ```
@@ -813,7 +963,9 @@ Format: remove_generator(generator)
 Description: Remove generator with device id.  
 Args:  
 > (1) generator: Tuple generator device id in format of (bus, ickt).  
+
 Rets: N/A  
+
 Example: N/A  
 ```python
 ```
@@ -823,7 +975,9 @@ Format: remove_wt_generator(generator)
 Description: Remove wind turbine generator with device id.  
 Args:  
 > (1) generator: Tuple wind turbine generator device id in format of (bus, ickt).  
+
 Rets: N/A  
+
 Example: N/A  
 ```python
 ```
@@ -833,7 +987,9 @@ Format: remove_pv_unit(unit)
 Description: Remove PV unit with device id.  
 Args:  
 > (1) unit: Tuple PV unit device id in format of (bus, ickt).  
+
 Rets: N/A  
+
 Example: N/A  
 ```python
 ```
@@ -843,7 +999,9 @@ Format: remove_load(load)
 Description: Remove load with device id.  
 Args:  
 > (1) load: Tuple load device id in format of (bus, ickt).  
+
 Rets: N/A  
+
 Example: N/A  
 ```python
 ```
@@ -853,7 +1011,9 @@ Format: remove_fixed_shunt(shunt)
 Description: Remove fixed shunt with device id.  
 Args:  
 > (1) shunt: Tuple fixed shunt device id in format of (bus, ickt).  
+
 Rets: N/A  
+
 Example: N/A  
 ```python
 ```
@@ -863,7 +1023,9 @@ Format: remove_line(line)
 Description: Remove transmission line with device id.  
 Args:  
 > (1) line: Tuple transmission line device id in format of (ibus, jbus, ickt).  
+
 Rets: N/A  
+
 Example: N/A  
 ```python
 ```
@@ -873,7 +1035,9 @@ Format: remove_hvdc(hvdc)
 Description: Remove HVDC link with device id.  
 Args:  
 > (1) hvdc: Tuple HVDC link device id in format of (ibus, jbus, ickt).  
+
 Rets: N/A  
+
 Example: N/A  
 ```python
 ```
@@ -883,9 +1047,11 @@ Format: remove_transformer(transformer)
 Description: Remove transformer with device id.  
 Args:  
 > (1) transformer: Tuple transformer device id in format of (ibus, jbus, ickt) or (ibus, jbus, kbus, ickt).  
+
 Rets: N/A  
 > Tips:  
 > kbus can be omitted if kbus=0, a.k.a., (ibus, jbus, 0, ickt) can be simplified as (ibus, jbus, ickt).  
+
 Example: N/A  
 ```python
 ```
@@ -895,7 +1061,9 @@ Format: remove_equivalent_device(device)
 Description: Remove equivalent device with device id.  
 Args:  
 > (1) device: Tuple equivalent device device id in format of (bus, ickt).  
+
 Rets: N/A  
+
 Example: N/A  
 ```python
 ```
@@ -905,7 +1073,9 @@ Format: remove_energy_storage(storage)
 Description: Remove energy storage with device id.  
 Args:  
 > (1) storage: Tuple energy storage device id in format of (bus, ickt).  
+
 Rets: N/A  
+
 Example: N/A  
 ```python
 ```
@@ -915,7 +1085,9 @@ Format: remove_area(areanumber)
 Description: Remove area with area number.  
 Args:  
 > (1) arenumber: area number to remove.  
+
 Rets: N/A  
+
 Example: N/A  
 ```python
 ```
@@ -925,7 +1097,9 @@ Format: remove_zone(zonenumber)
 Description: Remove zone with zone number.  
 Args:  
 > (1) zonenumber: zone number to remove.  
+
 Rets: N/A  
+
 Example: N/A  
 ```python
 ```
@@ -935,7 +1109,9 @@ Format: remove_owner(ownernumber)
 Description: Remove owner with owner number.  
 Args:  
 > (1) ownernumber: owner number to remove.  
+
 Rets: N/A  
+
 Example: N/A  
 ```python
 ```
@@ -946,9 +1122,11 @@ Description: Change bus number in the database..
 Args:  
 > (1) old_number: Old bus number.  
 > (2) new_number: New bus number.  
+
 Rets: N/A  
 > Tips:  
 > The new_number should be valid, a.k.a, should be positive and < system allowed maximum bus number.  
+
 Example: N/A  
 ```python
 ```
@@ -958,10 +1136,12 @@ Format: change_bus_number_with_file(file)
 Description: Change bus number in the database with csv file.  
 Args:  
 > (1) file: Bus pair csv file.  
+
 Rets: N/A  
 > Tips:  
 > The bus pair csv should have no header lines. Each line is a record, and each record should have the following format: "original_number, new_number".  
 > It is recommended that there should be no intersection between the sets of new bus numbers and old bus numbers.  
+
 Example: N/A  
 ```python
 ```
@@ -970,8 +1150,10 @@ Example: N/A
 Format: get_bus_count()  
 Description: Return number of buses, including both in-service and out-of-service buses.  
 Args: N/A  
+
 Rets:  
 > (1) Number of buses.  
+
 Example: N/A  
 ```python
 ```
@@ -980,8 +1162,10 @@ Example: N/A
 Format: get_generator_count()  
 Description: Return number of generators.  
 Args: N/A  
+
 Rets:  
 > (1) Number of generators.  
+
 Example: N/A  
 ```python
 ```
@@ -990,8 +1174,10 @@ Example: N/A
 Format: get_wt_generator_count()  
 Description: Return number of wind turbine generators.  
 Args: N/A  
+
 Rets:  
 > (1) Number of wind turbine generators.  
+
 Example: N/A  
 ```python
 ```
@@ -1000,8 +1186,10 @@ Example: N/A
 Format: get_pv_unit_count()  
 Description: Return number of PV units.  
 Args: N/A  
+
 Rets:  
 > (1) Number of PV units.  
+
 Example: N/A  
 ```python
 ```
@@ -1010,8 +1198,10 @@ Example: N/A
 Format: get_load_count()  
 Description: Return number of loads.  
 Args: N/A  
+
 Rets:  
 > (1) Number of loads.  
+
 Example: N/A  
 ```python
 ```
@@ -1020,8 +1210,10 @@ Example: N/A
 Format: get_fixed_shunt_count()  
 Description: Return number of fixed shunt.  
 Args: N/A  
+
 Rets:  
 > (1) Number of fixed shunts.  
+
 Example: N/A  
 ```python
 ```
@@ -1030,8 +1222,10 @@ Example: N/A
 Format: get_line_count()  
 Description: Return number of transmission lines.  
 Args: N/A  
+
 Rets:  
 > (1) Number of transmission lines.  
+
 Example: N/A  
 ```python
 ```
@@ -1040,8 +1234,10 @@ Example: N/A
 Format: get_transformer_count()  
 Description: Return number of transformers.  
 Args: N/A  
+
 Rets:  
 > (1) Number of transformers.  
+
 Example: N/A  
 ```python
 ```
@@ -1050,8 +1246,10 @@ Example: N/A
 Format: get_hvdc_count()  
 Description: Return number of HVDC links.  
 Args: N/A  
+
 Rets:  
 > (1) Number of HVDC links.  
+
 Example: N/A  
 ```python
 ```
@@ -1060,8 +1258,10 @@ Example: N/A
 Format: get_equivalent_device_count()  
 Description: Return number of equivalent devices.  
 Args: N/A  
+
 Rets:  
 > (1) Number of equivalent devices.  
+
 Example: N/A  
 ```python
 ```
@@ -1070,8 +1270,10 @@ Example: N/A
 Format: get_energy_storage_count()  
 Description: Return number of energy storages.  
 Args: N/A  
+
 Rets:  
 > (1) Number of energy storages.  
+
 Example: N/A  
 ```python
 ```
@@ -1080,8 +1282,10 @@ Example: N/A
 Format: get_area_count()  
 Description: Return number of areas.  
 Args: N/A  
+
 Rets:  
 > (1) Number of areas.  
+
 Example: N/A  
 ```python
 ```
@@ -1090,8 +1294,10 @@ Example: N/A
 Format: get_zone_count()  
 Description: Return number of zones.  
 Args: N/A  
+
 Rets:  
 > (1) Number of zones.  
+
 Example: N/A  
 ```python
 ```
@@ -1100,8 +1306,10 @@ Example: N/A
 Format: get_owner_count()  
 Description: Return number of owners.  
 Args: N/A  
+
 Rets:  
 > (1) Number of owners.  
+
 Example: N/A  
 ```python
 ```
@@ -1110,8 +1318,10 @@ Example: N/A
 Format: get_in_service_bus_count()  
 Description: Return number of in-service buses.  
 Args: N/A  
+
 Rets:  
 > (1) Number of in-service buses.  
+
 Example: N/A  
 ```python
 ```
@@ -1120,7 +1330,9 @@ Example: N/A
 Format: update_overshadowed_buses()  
 Description: Update overshowed buses.  
 Args: N/A  
+
 Rets: N/A  
+
 Example: N/A  
 ```python
 ```
@@ -1129,7 +1341,9 @@ Example: N/A
 Format: set_all_buses_un_overshadowed()  
 Description: Set all buses as un-overshowed.  
 Args: N/A  
+
 Rets: N/A  
+
 Example: N/A  
 ```python
 ```
@@ -1138,10 +1352,12 @@ Example: N/A
 Format: get_overshadowed_bus_count()  
 Description: Get number of overshowed buses. If there are n buses directly connected by zero impedance line or lines, n-1 buses are overshadowed by one of them.  
 Args: N/A  
+
 Rets:  
 > (1) Number of overshadowed buses.  
 > Tips:  
 > This function calls api to update overshadowed buses first.  
+
 Example: N/A  
 ```python
 ```
@@ -1151,8 +1367,10 @@ Format: is_bus_exist(bus)
 Description: Check if given bus exists or not.  
 Args:  
 > (1) bus: bus number.  
+
 Rets:  
 > (1) True if the bus exists, False otherwise.  
+
 Example: N/A  
 ```python
 ```
@@ -1162,8 +1380,10 @@ Format: is_generator_exist(generator)
 Description: Check if given generator exists or not.  
 Args:  
 > (1) generator: tuple of generator device id in format of (bus, ickt).  
+
 Rets:  
 > (1) True if the generator exists, False otherwise.  
+
 Example: N/A  
 ```python
 ```
@@ -1173,8 +1393,10 @@ Format: is_wt_generator_exist(generator)
 Description: Check if given wind turbine generator exists or not.  
 Args:  
 > (1) generator: tuple of wind turbine generator device id in format of (bus, ickt).  
+
 Rets:  
 > (1) True if the wind turbine generator exists, False otherwise.  
+
 Example: N/A  
 ```python
 ```
@@ -1184,8 +1406,10 @@ Format: is_pv_unit_exist(pv_unit)
 Description: Check if given PV unit exists or not.  
 Args:  
 > (1) pv_unit: tuple of PV unit device id in format of (bus, ickt).  
+
 Rets:  
 > (1) True if the PV unit exists, False otherwise.  
+
 Example: N/A  
 ```python
 ```
@@ -1195,8 +1419,10 @@ Format: is_load_exist(load)
 Description: Check if given load exists or not.  
 Args:  
 > (1) load: tuple of load device id in format of (bus, ickt).  
+
 Rets:  
 > (1) True if the load exists, False otherwise.  
+
 Example: N/A  
 ```python
 ```
@@ -1206,8 +1432,10 @@ Format: is_fixed_shunt_exist(shunt)
 Description: Check if given fixed shunt exists or not.  
 Args:  
 > (1) shunt: tuple of fixed shunt device id in format of (bus, ickt).  
+
 Rets:  
 > (1) True if the fixed shunt exists, False otherwise.  
+
 Example: N/A  
 ```python
 ```
@@ -1217,8 +1445,10 @@ Format: is_line_exist(line)
 Description: Check if given transmission line exists or not.  
 Args:  
 > (1) line: tuple of transmission line device id in format of (ibus, jbus, ickt).  
+
 Rets:  
 > (1) True if the transmission line exists, False otherwise.  
+
 Example: N/A  
 ```python
 ```
@@ -1228,10 +1458,12 @@ Format: is_transformer_exist(transformer)
 Description: Check if given transformer exists or not.  
 Args:  
 > (1) transformer: tuple of transformer device id in format of (ibus, jbus, ickt) or (ibus, jbus, kbus, ickt).  
+
 Rets:  
 > (1) True if the transformer exists, False otherwise.  
 > Tips:  
 > kbus can be omitted if kbus=0, a.k.a., (ibus, jbus, 0, ickt) can be simplified as (ibus, jbus, ickt).  
+
 Example: N/A  
 ```python
 ```
@@ -1241,8 +1473,10 @@ Format: is_hvdc_exist(hvdc)
 Description: Check if given HVDC link exists or not.  
 Args:  
 > (1) hvdc: tuple of HVDC link device id in format of (ibus, jbus, ickt).  
+
 Rets:  
 > (1) True if the HVDC link exists, False otherwise.  
+
 Example: N/A  
 ```python
 ```
@@ -1252,8 +1486,10 @@ Format: is_equivalent_device_exist(equivalent_device)
 Description: Check if given equivalent device exists or not.  
 Args:  
 > (1) equivalent_device: tuple of equivalent device device id in format of (bus, ickt).  
+
 Rets:  
 > (1) True if the equivalent device exists, False otherwise.  
+
 Example: N/A  
 ```python
 ```
@@ -1263,8 +1499,10 @@ Format: is_energy_storage_exist(energy_storage)
 Description: Check if given energy storage device exists or not.  
 Args:  
 > (1) energy_storage: tuple of energy storage device id in format of (bus, ickt).  
+
 Rets:  
 > (1) True if the energy storage device exists, False otherwise.  
+
 Example: N/A  
 ```python
 ```
@@ -1274,10 +1512,12 @@ Format: bus_name2number(name, vbase=0.0)
 Description: Converter bus name to bus number.  
 Args:  
 > (1) name: bus name.  
+
 Rets:  
 > (1) Bus number. 0 if bus does not exist.  
 > Tips:  
 > If two or more buses have the same bus name, only the first bus is returned.  
+
 Example: N/A  
 ```python
 ```
@@ -1287,8 +1527,10 @@ Format: bus_number2name(bus)
 Description: Converter bus number to bus name.  
 Args:  
 > (1) bus: bus number.  
+
 Rets:  
 > (1) String of bus name. Empty string if bus does not exist.  
+
 Example: N/A  
 ```python
 ```
@@ -1297,8 +1539,10 @@ Example: N/A
 Format: get_all_buses()  
 Description: Get all buses in the database.  
 Args: N/A  
+
 Rets:  
 > (1) Tuple of all buses. Empty tuple if no buses in the database.  
+
 Example: N/A  
 ```python
 ```
@@ -1314,8 +1558,10 @@ Args:
 > (5) area: area number. Returned buses must be in the area. Ignore the area constraint if area=0.  
 > (6) zone: zone number. Returned buses must be in the zone. Ignore the zone constraint if zone=0.  
 > (8) owner: owner number. Returned buses must be of the owner. Ignore the owner constraint if owner=0.  
+
 Rets:  
 > (1) Tuple of buses satisfying all constraints. Empty tuple if no buses are satisfying the constants.  
+
 Example: N/A  
 ```python
 ```
@@ -1324,8 +1570,10 @@ Example: N/A
 Format: get_all_generators()  
 Description: Get all generators in the database.  
 Args: N/A  
+
 Rets:  
 > (1) Tuple of all generators. Empty tuple if no generators in the database.  
+
 Example: N/A  
 ```python
 ```
@@ -1334,8 +1582,10 @@ Example: N/A
 Format: get_generators_at_bus(bus)  
 Description: Get all generators in the database.  
 Args: N/A  
+
 Rets:  
 > (1) Tuple of all generators. Empty tuple if no generators in the database.  
+
 Example: N/A  
 ```python
 ```
@@ -1344,8 +1594,10 @@ Example: N/A
 Format: get_all_wt_generators()  
 Description: Get all wind turbine generators in the database.  
 Args: N/A  
+
 Rets:  
 > (1) Tuple of all wind turbine generators. Empty tuple if no wind turbine generators in the database.  
+
 Example: N/A  
 ```python
 ```
@@ -1355,8 +1607,10 @@ Format: get_wt_generators_at_bus(bus)
 Description: Get all wind turbine generators at given bus.  
 Args:  
 > (1) bus: bus number  
+
 Rets:  
 > (1) Tuple of all wind turbine generators at given bus. Empty tuple if no wind turbine generators at given bus.  
+
 Example: N/A  
 ```python
 ```
@@ -1365,8 +1619,10 @@ Example: N/A
 Format: get_all_pv_units()  
 Description: Get all PV units in the database.  
 Args: N/A  
+
 Rets:  
 > (1) Tuple of all PV units. Empty tuple if no PV units in the database.  
+
 Example: N/A  
 ```python
 ```
@@ -1376,8 +1632,10 @@ Format: get_pv_units_at_bus(bus)
 Description: Get all PV units at given bus.  
 Args:  
 > (1) bus: bus number  
+
 Rets:  
 > (1) Tuple of all PV units at given bus. Empty tuple if no PV units at given bus.  
+
 Example: N/A  
 ```python
 ```
@@ -1386,8 +1644,10 @@ Example: N/A
 Format: get_all_energy_storages()  
 Description: Get all energy storages in the database.  
 Args: N/A  
+
 Rets:  
 > (1) Tuple of all energy storages. Empty tuple if no energy storages in the database.  
+
 Example: N/A  
 ```python
 ```
@@ -1397,8 +1657,10 @@ Format: get_energy_storages_at_bus(bus)
 Description: Get all energy storages at bus with input bus number.  
 Args:  
 > (1) bus: bus number  
+
 Rets:  
 > (1) Tuple of all energy storages at given bus. Empty tuple if no energy storages at given bus.  
+
 Example: N/A  
 ```python
 ```
@@ -1407,8 +1669,10 @@ Example: N/A
 Format: get_all_loads()  
 Description: Get all loads in the database.  
 Args: N/A  
+
 Rets:  
 > (1) Tuple of all loads. Empty tuple if no loads in the database.  
+
 Example: N/A  
 ```python
 ```
@@ -1418,8 +1682,10 @@ Format: get_loads_at_bus(bus)
 Description: Get all loads at bus with input bus number.  
 Args:  
 > (1) bus: bus number  
+
 Rets:  
 > (1) Tuple of all loads at given bus. Empty tuple if no loads at given bus.  
+
 Example: N/A  
 ```python
 ```
@@ -1428,8 +1694,10 @@ Example: N/A
 Format: get_all_fixed_shunts()  
 Description: Get all fixed shunts in the database.  
 Args: N/A  
+
 Rets:  
 > (1) Tuple of all fixed shunt. Empty tuple if no fixed shunts in the database.  
+
 Example: N/A  
 ```python
 ```
@@ -1439,8 +1707,10 @@ Format: get_fixed_shunts_at_bus(bus)
 Description: Get all fixed shunts at bus with input bus number.  
 Args:  
 > (1) bus: bus number  
+
 Rets:  
 > (1) Tuple of all fixed shunts at given bus. Empty tuple if no fixed shunts at given bus.  
+
 Example: N/A  
 ```python
 ```
@@ -1449,8 +1719,10 @@ Example: N/A
 Format: get_all_equivalent_devices()  
 Description: Get all equivalent devices in the database.  
 Args: N/A  
+
 Rets:  
 > (1) Tuple of all equivalent devices. Empty tuple if no equivalent devices in the database.  
+
 Example: N/A  
 ```python
 ```
@@ -1460,8 +1732,10 @@ Format: get_equivalent_devices_at_bus(bus)
 Description: Get all equivalent devices at bus with input bus number.  
 Args:  
 > (1) bus: bus number  
+
 Rets:  
 > (1) Tuple of all equivalent devices at given bus. Empty tuple if no equivalent devices at given bus.  
+
 Example: N/A  
 ```python
 ```
@@ -1470,8 +1744,10 @@ Example: N/A
 Format: get_all_lines()  
 Description: Get all transmission lines in the database.  
 Args: N/A  
+
 Rets:  
 > (1) Tuple of all transmission lines. Empty tuple if no transmission lines in the database.  
+
 Example: N/A  
 ```python
 ```
@@ -1481,8 +1757,10 @@ Format: get_lines_at_bus(bus)
 Description: Get all transmission lines at bus with input bus number.  
 Args:  
 > (1) bus: bus number  
+
 Rets:  
 > (1) Tuple of all transmission lines at given bus. Empty tuple if no transmission lines at given bus.  
+
 Example: N/A  
 ```python
 ```
@@ -1493,8 +1771,10 @@ Description: Get all transmission lines between ibus and jbus.
 Args:  
 > (1) ibus: i-side bus number  
 > (2) jbus: j-side bus number  
+
 Rets:  
 > (1) Tuple of all transmission lines between given buses. Empty tuple if no transmission lines between given buses.  
+
 Example:  
 ```python
 get_lines_between_buses(1,2)  
@@ -1505,8 +1785,10 @@ Example: N/A
 Format: get_all_transformers()  
 Description: Get all transformers in the database.  
 Args: N/A  
+
 Rets:  
 > (1) Tuple of all transformers. Empty tuple if no transformers in the database.  
+
 Example: N/A  
 ```python
 ```
@@ -1516,8 +1798,10 @@ Format: get_transformers_at_bus(bus)
 Description: Get all transformers at bus with input bus number.  
 Args:  
 > (1) bus: bus number  
+
 Rets:  
 > (1) Tuple of all transformers at given bus. Empty tuple if no transformers at given bus.  
+
 Example: N/A  
 ```python
 ```
@@ -1529,8 +1813,10 @@ Args:
 > (1) ibus: i-side bus number  
 > (2) jbus: j-side bus number  
 > (3) kbus: k-side bus number, 0 for two-winding transformers  
+
 Rets:  
 > (1) Tuple of all transformers between given buses. Empty tuple if no transformers between given buses.  
+
 Example:  
 ```python
 get_transformers_between_buses(1,2)  
@@ -1543,8 +1829,10 @@ Example: N/A
 Format: get_all_hvdcs()  
 Description: Get all HVDC links in the database.  
 Args: N/A  
+
 Rets:  
 > (1) Tuple of all HVDC links. Empty tuple if no HVDC links in the database.  
+
 Example: N/A  
 ```python
 ```
@@ -1554,8 +1842,10 @@ Format: get_hvdcs_at_bus(bus)
 Description: Get all HVDC links at bus with input bus number.  
 Args:  
 > (1) bus: bus number  
+
 Rets:  
 > (1) Tuple of all HVDC links at given bus. Empty tuple if no HVDC links at given bus.  
+
 Example: N/A  
 ```python
 ```
@@ -1566,8 +1856,10 @@ Description: Get all HVDC links between ibus and jbus.
 Args:  
 > (1) ibus: i-side bus number  
 > (2) jbus: j-side bus number  
+
 Rets:  
 > (1) Tuple of all HVDC links between given buses. Empty tuple if no HVDC links between given buses.  
+
 Example:  
 ```python
 get_hvdcs_between_buses(1,2)  
@@ -1580,8 +1872,10 @@ Description: Get all generators satisfying area and zone constraints.
 Args:  
 > (1) area: Area number. Retured generators must be in the area. Area constraint is ignored if area=0.  
 > (2) zone: Zone number. Retured generators must be in the zone. Zone constraint is ignored if zone=0.  
+
 Rets:  
 > (1) Tuple of all generators in given area and zone. Empty tuple if none in given area and zone.  
+
 Example: N/A  
 ```python
 ```
@@ -1592,8 +1886,10 @@ Description: Get all wind trubine generators satisfying area and zone constraint
 Args:  
 > (1) area: Area number. Retured wind turbine generators must be in the area. Area constraint is ignored if area=0.  
 > (2) zone: Zone number. Retured wind turbine generators must be in the zone. Zone constraint is ignored if zone=0.  
+
 Rets:  
 > (1) Tuple of all wind turbine generators in given area and zone. Empty tuple if none in given area and zone.  
+
 Example: N/A  
 ```python
 ```
@@ -1604,8 +1900,10 @@ Description: Get all PV units satisfying area and zone constraints.
 Args:  
 > (1) area: Area number. Retured PV units must be in the area. Area constraint is ignored if area=0.  
 > (2) zone: Zone number. Retured PV units must be in the zone. Zone constraint is ignored if zone=0.  
+
 Rets:  
 > (1) Tuple of all PV units in given area and zone. Empty tuple if none in given area and zone.  
+
 Example: N/A  
 ```python
 ```
@@ -1616,8 +1914,10 @@ Description: Get all loads satisfying area and zone constraints.
 Args:  
 > (1) area: Area number. Retured loads must be in the area. Area constraint is ignored if area=0.  
 > (2) zone: Zone number. Retured loads must be in the zone. Zone constraint is ignored if zone=0.  
+
 Rets:  
 > (1) Tuple of all loads in given area and zone. Empty tuple if none in given area and zone.  
+
 Example: N/A  
 ```python
 ```
@@ -1626,8 +1926,10 @@ Example: N/A
 Format: get_all_areas()  
 Description: Get all areas in the database.  
 Args: N/A  
+
 Rets:  
 > (1) Tuple of all areas number. Empty tuple if no areas in the database.  
+
 Example: N/A  
 ```python
 ```
@@ -1636,8 +1938,10 @@ Example: N/A
 Format: get_all_zones()  
 Description: Get all zones in the database.  
 Args: N/A  
+
 Rets:  
 > (1) Tuple of all zones number. Empty tuple if no zones in the database.  
+
 Example: N/A  
 ```python
 ```
@@ -1646,8 +1950,10 @@ Example: N/A
 Format: get_all_owners()  
 Description: Get all owners in the database.  
 Args: N/A  
+
 Rets:  
 > (1) Tuple of all owners number. Empty tuple if no owners in the database.  
+
 Example: N/A  
 ```python
 ```
@@ -1659,11 +1965,13 @@ Args:
 > (1) bus: bus number.  
 > (2) par_type: String of parameter type. Choose one from {"I", "F", "D", "S", "B"}.  
 > (3) par_name: String of parameter name.  
+
 Rets:  
 > (1) Value of parameter.  
 > Tips:  
 > The par_type meaning: "I": integer number, "F" or "D": float number, "S": string, "B": boolean data.  
 > The type of given parameter MUST be consistent with the given parameter type. Otherwise, 0, 0.0, "", or False will be returned.  
+
 Example: N/A  
 ```python
 ```
@@ -1675,11 +1983,13 @@ Args:
 > (1) generator: Generator device id in format of (bus, ickt)  
 > (2) par_type: String of parameter type. Choose one from {"I", "F", "D", "S", "B"}.  
 > (3) par_name: String of parameter name.  
+
 Rets:  
 > (1) Value of parameter.  
 > Tips:  
 > The par_type meaning: "I": integer number, "F" or "D": float number, "S": string, "B": boolean data.  
 > The type of given parameter MUST be consistent with the given parameter type. Otherwise, 0, 0.0, "", or False will be returned.  
+
 Example: N/A  
 ```python
 ```
@@ -1691,11 +2001,13 @@ Args:
 > (1) wt_generator: Wind turbine generator device id in format of (bus, ickt)  
 > (2) par_type: String of parameter type. Choose one from {"I", "F", "D", "S", "B"}.  
 > (3) par_name: String of parameter name.  
+
 Rets:  
 > (1) Value of parameter.  
 > Tips:  
 > The par_type meaning: "I": integer number, "F" or "D": float number, "S": string, "B": boolean data.  
 > The type of given parameter MUST be consistent with the given parameter type. Otherwise, 0, 0.0, "", or False will be returned.  
+
 Example: N/A  
 ```python
 ```
@@ -1707,11 +2019,13 @@ Args:
 > (1) pv_unit: PV unit device id in format of (bus, ickt)  
 > (2) par_type: String of parameter type. Choose one from {"I", "F", "D", "S", "B"}.  
 > (3) par_name: String of parameter name.  
+
 Rets:  
 > (1) Value of parameter.  
 > Tips:  
 > The par_type meaning: "I": integer number, "F" or "D": float number, "S": string, "B": boolean data.  
 > The type of given parameter MUST be consistent with the given parameter type. Otherwise, 0, 0.0, "", or False will be returned.  
+
 Example: N/A  
 ```python
 ```
@@ -1723,11 +2037,13 @@ Args:
 > (1) energy_storage: Energy storage device id in format of (bus, ickt)  
 > (2) par_type: String of parameter type. Choose one from {"I", "F", "D", "S", "B"}.  
 > (3) par_name: String of parameter name.  
+
 Rets:  
 > (1) Value of parameter.  
 > Tips:  
 > The par_type meaning: "I": integer number, "F" or "D": float number, "S": string, "B": boolean data.  
 > The type of given parameter MUST be consistent with the given parameter type. Otherwise, 0, 0.0, "", or False will be returned.  
+
 Example: N/A  
 ```python
 ```
@@ -1739,11 +2055,13 @@ Args:
 > (1) load: Load device id in format of (bus, ickt)  
 > (2) par_type: String of parameter type. Choose one from {"I", "F", "D", "S", "B"}.  
 > (3) par_name: String of parameter name.  
+
 Rets:  
 > (1) Value of parameter.  
 > Tips:  
 > The par_type meaning: "I": integer number, "F" or "D": float number, "S": string, "B": boolean data.  
 > The type of given parameter MUST be consistent with the given parameter type. Otherwise, 0, 0.0, "", or False will be returned.  
+
 Example: N/A  
 ```python
 ```
@@ -1755,11 +2073,13 @@ Args:
 > (1) fixed_shunt: Fixed shunt device id in format of (bus, ickt)  
 > (2) par_type: String of parameter type. Choose one from {"I", "F", "D", "S", "B"}.  
 > (3) par_name: String of parameter name.  
+
 Rets:  
 > (1) Value of parameter.  
 > Tips:  
 > The par_type meaning: "I": integer number, "F" or "D": float number, "S": string, "B": boolean data.  
 > The type of given parameter MUST be consistent with the given parameter type. Otherwise, 0, 0.0, "", or False will be returned.  
+
 Example: N/A  
 ```python
 ```
@@ -1771,11 +2091,13 @@ Args:
 > (1) equivalent_device: Equivalent device device id in format of (bus, ickt)  
 > (2) par_type: String of parameter type. Choose one from {"I", "F", "D", "S", "B"}.  
 > (3) par_name: String of parameter name.  
+
 Rets:  
 > (1) Value of parameter.  
 > Tips:  
 > The par_type meaning: "I": integer number, "F" or "D": float number, "S": string, "B": boolean data.  
 > The type of given parameter MUST be consistent with the given parameter type. Otherwise, 0, 0.0, "", or False will be returned.  
+
 Example: N/A  
 ```python
 ```
@@ -1787,11 +2109,13 @@ Args:
 > (1) line: Transmission line device id in format of (ibus, jbus, ickt)  
 > (2) par_type: String of parameter type. Choose one from {"I", "F", "D", "S", "B"}.  
 > (3) par_name: String of parameter name.  
+
 Rets:  
 > (1) Value of parameter.  
 > Tips:  
 > The par_type meaning: "I": integer number, "F" or "D": float number, "S": string, "B": boolean data.  
 > The type of given parameter MUST be consistent with the given parameter type. Otherwise, 0, 0.0, "", or False will be returned.  
+
 Example: N/A  
 ```python
 ```
@@ -1804,12 +2128,14 @@ Args:
 > (2) par_type: String of parameter type. Choose one from {"I", "F", "D", "S", "B"}.  
 > (3) side: String of side. One of {"PRIMARY", "SECONDARY", "TERTIARY", "TRANSFORMER"}  
 > (4) par_name: String of parameter name.  
+
 Rets:  
 > (1) Value of parameter.  
 > Tips:  
 > kbus can be omitted if kbus=0, a.k.a., (ibus, jbus, 0, ickt) can be simplified as (ibus, jbus, ickt).  
 > The par_type meaning: "I": integer number, "F" or "D": float number, "S": string, "B": boolean data.  
 > The type of given parameter MUST be consistent with the given parameter type. Otherwise, 0, 0.0, "", or False will be returned.  
+
 Example: N/A  
 ```python
 ```
@@ -1822,11 +2148,13 @@ Args:
 > (2) par_type: String of parameter type. Choose one from {"I", "F", "D", "S", "B"}.  
 > (3) side: String of side. One of {"RECTIFIER", "INVERTER", "HVDC"}  
 > (4) par_name: String of parameter name.  
+
 Rets:  
 > (1) Value of parameter.  
 > Tips:  
 > The par_type meaning: "I": integer number, "F" or "D": float number, "S": string, "B": boolean data.  
 > The type of given parameter MUST be consistent with the given parameter type. Otherwise, 0, 0.0, "", or False will be returned.  
+
 Example: N/A  
 ```python
 ```
@@ -1838,11 +2166,13 @@ Args:
 > (1) area: Area number.  
 > (2) par_type: String of parameter type. Choose one from {"I", "F", "D", "S", "B"}.  
 > (3) par_name: String of parameter name.  
+
 Rets:  
 > (1) Value of parameter.  
 > Tips:  
 > The par_type meaning: "I": integer number, "F" or "D": float number, "S": string, "B": boolean data.  
 > The type of given parameter MUST be consistent with the given parameter type. Otherwise, 0, 0.0, "", or False will be returned.  
+
 Example: N/A  
 ```python
 ```
@@ -1854,11 +2184,13 @@ Args:
 > (1) zone: Zone number.  
 > (2) par_type: String of parameter type. Choose one from {"I", "F", "D", "S", "B"}.  
 > (3) par_name: String of parameter name.  
+
 Rets:  
 > (1) Value of parameter.  
 > Tips:  
 > The par_type meaning: "I": integer number, "F" or "D": float number, "S": string, "B": boolean data.  
 > The type of given parameter MUST be consistent with the given parameter type. Otherwise, 0, 0.0, "", or False will be returned.  
+
 Example: N/A  
 ```python
 ```
@@ -1870,11 +2202,13 @@ Args:
 > (1) owner: Owner number.  
 > (2) par_type: String of parameter type. Choose one from {"I", "F", "D", "S", "B"}.  
 > (3) par_name: String of parameter name.  
+
 Rets:  
 > (1) Value of parameter.  
 > Tips:  
 > The par_type meaning: "I": integer number, "F" or "D": float number, "S": string, "B": boolean data.  
 > The type of given parameter MUST be consistent with the given parameter type. Otherwise, 0, 0.0, "", or False will be returned.  
+
 Example: N/A  
 ```python
 ```
@@ -1887,11 +2221,13 @@ Args:
 > (2) par_type: String of parameter type. Choose one from {"I", "F", "D", "S", "B"}.  
 > (3) par_name: String of parameter name.  
 > (4) value: Value of parameter.  
+
 Rets: N/A  
 > Tips:  
 > The par_type meaning: "I": integer number, "F" or "D": float number, "S": string, "B": boolean data.  
 > The type of given parameter MUST be consistent with the given parameter type. Otherwise, nothing will be done.  
 > The value MUST be consistent with the given parameter type. Otherwise, function may malfunction and package may exist with error.  
+
 Example: N/A  
 ```python
 ```
@@ -1904,11 +2240,13 @@ Args:
 > (2) par_type: String of parameter type. Choose one from {"I", "F", "D", "S", "B"}.  
 > (3) par_name: String of parameter name.  
 > (4) value: Value of parameter.  
+
 Rets: N/A  
 > Tips:  
 > The par_type meaning: "I": integer number, "F" or "D": float number, "S": string, "B": boolean data.  
 > The type of given parameter MUST be consistent with the given parameter type. Otherwise, nothing will be done.  
 > The value MUST be consistent with the given parameter type. Otherwise, function may malfunction and package may exist with error.  
+
 Example: N/A  
 ```python
 ```
@@ -1921,11 +2259,13 @@ Args:
 > (2) par_type: String of parameter type. Choose one from {"I", "F", "D", "S", "B"}.  
 > (3) par_name: String of parameter name.  
 > (4) value: Value of parameter.  
+
 Rets: N/A  
 > Tips:  
 > The par_type meaning: "I": integer number, "F" or "D": float number, "S": string, "B": boolean data.  
 > The type of given parameter MUST be consistent with the given parameter type. Otherwise, nothing will be done.  
 > The value MUST be consistent with the given parameter type. Otherwise, function may malfunction and package may exist with error.  
+
 Example: N/A  
 ```python
 ```
@@ -1938,11 +2278,13 @@ Args:
 > (2) par_type: String of parameter type. Choose one from {"I", "F", "D", "S", "B"}.  
 > (3) par_name: String of parameter name.  
 > (4) value: Value of parameter.  
+
 Rets: N/A  
 > Tips:  
 > The par_type meaning: "I": integer number, "F" or "D": float number, "S": string, "B": boolean data.  
 > The type of given parameter MUST be consistent with the given parameter type. Otherwise, nothing will be done.  
 > The value MUST be consistent with the given parameter type. Otherwise, function may malfunction and package may exist with error.  
+
 Example: N/A  
 ```python
 ```
@@ -1955,11 +2297,13 @@ Args:
 > (2) par_type: String of parameter type. Choose one from {"I", "F", "D", "S", "B"}.  
 > (3) par_name: String of parameter name.  
 > (4) value: Value of parameter.  
+
 Rets: N/A  
 > Tips:  
 > The par_type meaning: "I": integer number, "F" or "D": float number, "S": string, "B": boolean data.  
 > The type of given parameter MUST be consistent with the given parameter type. Otherwise, nothing will be done.  
 > The value MUST be consistent with the given parameter type. Otherwise, function may malfunction and package may exist with error.  
+
 Example: N/A  
 ```python
 ```
@@ -1970,8 +2314,10 @@ Description: Set generator power.
 Args:  
 > (1) generator: Generator device id in format of (bus, ickt).  
 > (2) s: Complex power generation in MVA.  
+
 Rets: N/A  
 > Tips: N/A  
+
 Example:  
 ```python
 set_generator_power((1,"#1"), 100+20j)  
@@ -1984,8 +2330,10 @@ Description: Set wt generator power.
 Args:  
 > (1) wt_generator: WT generator device id in format of (bus, ickt).  
 > (2) s: Complex power generation in MVA.  
+
 Rets: N/A  
 > Tips: N/A  
+
 Example:  
 ```python
 set_wt_generator_power((1,"#1"), 100+20j)  
@@ -1998,8 +2346,10 @@ Description: Set pv unit power.
 Args:  
 > (1) pv_unit: PV unit device id in format of (bus, ickt).  
 > (2) s: Complex power generation in MVA.  
+
 Rets: N/A  
 > Tips: N/A  
+
 Example:  
 ```python
 set_pv_unit_power((1,"#1"), 100+20j)  
@@ -2012,8 +2362,10 @@ Description: Set energy storage power.
 Args:  
 > (1) energy_storage: Energy storage device id in format of (bus, ickt).  
 > (2) s: Complex power generation in MVA.  
+
 Rets: N/A  
 > Tips: N/A  
+
 Example:  
 ```python
 set_energy_storage_power((1,"#1"), 100+20j)  
@@ -2028,11 +2380,13 @@ Args:
 > (2) par_type: String of parameter type. Choose one from {"I", "F", "D", "S", "B"}.  
 > (3) par_name: String of parameter name.  
 > (4) value: Value of parameter.  
+
 Rets: N/A  
 > Tips:  
 > The par_type meaning: "I": integer number, "F" or "D": float number, "S": string, "B": boolean data.  
 > The type of given parameter MUST be consistent with the given parameter type. Otherwise, nothing will be done.  
 > The value MUST be consistent with the given parameter type. Otherwise, function may malfunction and package may exist with error.  
+
 Example: N/A  
 ```python
 ```
@@ -2045,9 +2399,11 @@ Args:
 > (2) sp: Complex constant power load in MVA.  
 > (3) si: Complex constant current load in MVA.  
 > (4) sz: Complex constant impedance load in MVA.  
+
 Rets: N/A  
 > Tips:  
 > If the load component is None, the specific component is ignored.  
+
 Example:  
 ```python
 set_load_power((1,"#1"), 100+20j) # set constant power part only  
@@ -2063,11 +2419,13 @@ Args:
 > (2) par_type: String of parameter type. Choose one from {"I", "F", "D", "S", "B"}.  
 > (3) par_name: String of parameter name.  
 > (4) value: Value of parameter.  
+
 Rets: N/A  
 > Tips:  
 > The par_type meaning: "I": integer number, "F" or "D": float number, "S": string, "B": boolean data.  
 > The type of given parameter MUST be consistent with the given parameter type. Otherwise, nothing will be done.  
 > The value MUST be consistent with the given parameter type. Otherwise, function may malfunction and package may exist with error.  
+
 Example: N/A  
 ```python
 ```
@@ -2080,11 +2438,13 @@ Args:
 > (2) par_type: String of parameter type. Choose one from {"I", "F", "D", "S", "B"}.  
 > (3) par_name: String of parameter name.  
 > (4) value: Value of parameter.  
+
 Rets: N/A  
 > Tips:  
 > The par_type meaning: "I": integer number, "F" or "D": float number, "S": string, "B": boolean data.  
 > The type of given parameter MUST be consistent with the given parameter type. Otherwise, nothing will be done.  
 > The value MUST be consistent with the given parameter type. Otherwise, function may malfunction and package may exist with error.  
+
 Example: N/A  
 ```python
 ```
@@ -2097,11 +2457,13 @@ Args:
 > (2) par_type: String of parameter type. Choose one from {"I", "F", "D", "S", "B"}.  
 > (3) par_name: String of parameter name.  
 > (4) value: Value of parameter.  
+
 Rets: N/A  
 > Tips:  
 > The par_type meaning: "I": integer number, "F" or "D": float number, "S": string, "B": boolean data.  
 > The type of given parameter MUST be consistent with the given parameter type. Otherwise, nothing will be done.  
 > The value MUST be consistent with the given parameter type. Otherwise, function may malfunction and package may exist with error.  
+
 Example: N/A  
 ```python
 ```
@@ -2115,12 +2477,14 @@ Args:
 > (3) side: String of side. One of {"PRIMARY", "SECONDARY", "TERTIARY", "TRANSFORMER"}  
 > (4) par_name: String of parameter name.  
 > (5) value: Value of parameter.  
+
 Rets: N/A  
 > Tips:  
 > kbus can be omitted if kbus=0, a.k.a., (ibus, jbus, 0, ickt) can be simplified as (ibus, jbus, ickt).  
 > The par_type meaning: "I": integer number, "F" or "D": float number, "S": string, "B": boolean data.  
 > The type of given parameter MUST be consistent with the given parameter type. Otherwise, nothing will be done.  
 > The value MUST be consistent with the given parameter type. Otherwise, function may malfunction and package may exist with error.  
+
 Example: N/A  
 ```python
 ```
@@ -2134,11 +2498,13 @@ Args:
 > (3) side: String of side. One of {"RECTIFIER", "INVERTER", "HVDC"}  
 > (4) par_name: String of parameter name.  
 > (5) value: Value of parameter.  
+
 Rets: N/A  
 > Tips:  
 > The par_type meaning: "I": integer number, "F" or "D": float number, "S": string, "B": boolean data.  
 > The type of given parameter MUST be consistent with the given parameter type. Otherwise, nothing will be done.  
 > The value MUST be consistent with the given parameter type. Otherwise, function may malfunction and package may exist with error.  
+
 Example: N/A  
 ```python
 ```
@@ -2149,7 +2515,9 @@ Description: Set HVDC link power command.
 Args:  
 > (1) hvdc: HVDC link device id in format of (ibus, jbus, ickt).  
 > (2) p: power command in MW.  
+
 Rets: N/A  
+
 Example:  
 ```python
 set_hvdc_power((1,2,"DC1"), 2000)  
@@ -2164,11 +2532,13 @@ Args:
 > (2) par_type: String of parameter type. Choose one from {"I", "F", "D", "S", "B"}.  
 > (3) par_name: String of parameter name.  
 > (4) value: Value of parameter.  
+
 Rets: N/A  
 > Tips:  
 > The par_type meaning: "I": integer number, "F" or "D": float number, "S": string, "B": boolean data.  
 > The type of given parameter MUST be consistent with the given parameter type. Otherwise, nothing will be done.  
 > The value MUST be consistent with the given parameter type. Otherwise, function may malfunction and package may exist with error.  
+
 Example: N/A  
 ```python
 ```
@@ -2181,11 +2551,13 @@ Args:
 > (2) par_type: String of parameter type. Choose one from {"I", "F", "D", "S", "B"}.  
 > (3) par_name: String of parameter name.  
 > (4) value: Value of parameter.  
+
 Rets: N/A  
 > Tips:  
 > The par_type meaning: "I": integer number, "F" or "D": float number, "S": string, "B": boolean data.  
 > The type of given parameter MUST be consistent with the given parameter type. Otherwise, nothing will be done.  
 > The value MUST be consistent with the given parameter type. Otherwise, function may malfunction and package may exist with error.  
+
 Example: N/A  
 ```python
 ```
@@ -2198,11 +2570,13 @@ Args:
 > (2) par_type: String of parameter type. Choose one from {"I", "F", "D", "S", "B"}.  
 > (3) par_name: String of parameter name.  
 > (4) value: Value of parameter.  
+
 Rets: N/A  
 > Tips:  
 > The par_type meaning: "I": integer number, "F" or "D": float number, "S": string, "B": boolean data.  
 > The type of given parameter MUST be consistent with the given parameter type. Otherwise, nothing will be done.  
 > The value MUST be consistent with the given parameter type. Otherwise, function may malfunction and package may exist with error.  
+
 Example: N/A  
 ```python
 ```
@@ -2220,7 +2594,9 @@ Description: Set dynamic model from string.
 Args:  
 > (1) data: String of model data.  
 > (2) file_type: Model data type.  
+
 Rets: N/A  
+
 Example: N/A  
 ```python
 ```
@@ -2231,7 +2607,9 @@ Description: Disable generator related model of specific type.
 Args:  
 > (1) generator: Generator device id in format of (bus, ickt).  
 > (2) model_type: String of model type.  
+
 Rets: N/A  
+
 Example: N/A  
 ```python
 ```
@@ -2242,7 +2620,9 @@ Description: Enable generator related model of specific type.
 Args:  
 > (1) generator: Generator device id in format of (bus, ickt).  
 > (2) model_type: String of model type.  
+
 Rets: N/A  
+
 Example: N/A  
 ```python
 ```
@@ -2253,10 +2633,12 @@ Description: Get generator related model name.
 Args:  
 > (1) generator: Generator device id in format of (bus, ickt).  
 > (2) model_type: String of model type.  
+
 Rets:  
 > (1) String of model name.  
 > Tips:  
 > If model type is not supported, empty string is returned.  
+
 Example: N/A  
 ```python
 ```
@@ -2268,10 +2650,12 @@ Args:
 > (1) generator: Generator device id in format of (bus, ickt).  
 > (2) model_type: String of model type.  
 > (3) par_name: String of parameter name.  
+
 Rets:  
 > (1) Value of parameter  
 > Tips:  
 > If model type or parameter name is not supported, 0.0 is returned.  
+
 Example: N/A  
 ```python
 ```
@@ -2284,10 +2668,12 @@ Args:
 > (2) model_type: String of model type.  
 > (3) par_name: String of parameter name.  
 > (4) value: Value of parameter.  
+
 Rets: N/A  
 > Tips:  
 > If model type or parameter name is not supported, nothing will be changed.  
 > If value is not a number, function may malfunction and package may exit with error.  
+
 Example: N/A  
 ```python
 ```
@@ -2298,10 +2684,12 @@ Description: Get generator related model parameter pair.
 Args:  
 > (1) generator: Generator device id in format of (bus, ickt).  
 > (2) model_type: String of model type.  
+
 Rets:  
 > (1) Tuple of parameter name and value pairs. Each parameter name and value pair is in format of (string of parameter name, value of parameter).  
 > Tips:  
 > If model type is not supported, empty tuple is returned.  
+
 Example: N/A  
 ```python
 ```
@@ -2312,10 +2700,12 @@ Description: Get wind turbine generator related model name.
 Args:  
 > (1) generator: Wind turbine generator device id in format of (bus, ickt).  
 > (2) model_type: String of model type.  
+
 Rets:  
 > (1) String of model name.  
 > Tips:  
 > If model type is not supported, empty string is returned.  
+
 Example: N/A  
 ```python
 ```
@@ -2327,10 +2717,12 @@ Args:
 > (1) generator: Wind turbine generator device id in format of (bus, ickt).  
 > (2) model_type: String of model type.  
 > (3) par_name: String of parameter name.  
+
 Rets:  
 > (1) Value of parameter  
 > Tips:  
 > If model type or parameter name is not supported, 0.0 is returned.  
+
 Example: N/A  
 ```python
 ```
@@ -2343,10 +2735,12 @@ Args:
 > (2) model_type: String of model type.  
 > (3) par_name: String of parameter name.  
 > (4) value: Value of parameter.  
+
 Rets: N/A  
 > Tips:  
 > If model type or parameter name is not supported, nothing will be changed.  
 > If value is not a number, function may malfunction and package may exit with error.  
+
 Example: N/A  
 ```python
 ```
@@ -2357,10 +2751,12 @@ Description: Get wind turbine generator related model parameter pair.
 Args:  
 > (1) generator: Wind turbine generator device id in format of (bus, ickt).  
 > (2) model_type: String of model type.  
+
 Rets:  
 > (1) Tuple of parameter name and value pairs. Each parameter name and value pair is in format of (string of parameter name, value of parameter).  
 > Tips:  
 > If model type is not supported, empty tuple is returned.  
+
 Example: N/A  
 ```python
 ```
@@ -2371,10 +2767,12 @@ Description: Get PV unit related model name.
 Args:  
 > (1) pv_unit: PV unit device id in format of (bus, ickt).  
 > (2) model_type: String of model type.  
+
 Rets:  
 > (1) String of model name.  
 > Tips:  
 > If model type is not supported, empty string is returned.  
+
 Example: N/A  
 ```python
 ```
@@ -2386,10 +2784,12 @@ Args:
 > (1) pv_unit: PV unit device id in format of (bus, ickt).  
 > (2) model_type: String of model type.  
 > (3) par_name: String of parameter name.  
+
 Rets:  
 > (1) Value of parameter  
 > Tips:  
 > If model type or parameter name is not supported, 0.0 is returned.  
+
 Example: N/A  
 ```python
 ```
@@ -2402,10 +2802,12 @@ Args:
 > (2) model_type: String of model type.  
 > (3) par_name: String of parameter name.  
 > (4) value: Value of parameter.  
+
 Rets: N/A  
 > Tips:  
 > If model type or parameter name is not supported, nothing will be changed.  
 > If value is not a number, function may malfunction and package may exit with error.  
+
 Example: N/A  
 ```python
 ```
@@ -2416,10 +2818,12 @@ Description: Get pv unit related model parameter pair.
 Args:  
 > (1) pv_unit: PV unit device id in format of (bus, ickt).  
 > (2) model_type: String of model type.  
+
 Rets:  
 > (1) Tuple of parameter name and value pairs. Each parameter name and value pair is in format of (string of parameter name, value of parameter).  
 > Tips:  
 > If model type is not supported, empty tuple is returned.  
+
 Example: N/A  
 ```python
 ```
@@ -2430,10 +2834,12 @@ Description: Get load related model name.
 Args:  
 > (1) load: Load device id in format of (bus, ickt).  
 > (2) model_type: String of model type.  
+
 Rets:  
 > (1) String of model name.  
 > Tips:  
 > If model type is not supported, empty string is returned.  
+
 Example: N/A  
 ```python
 ```
@@ -2445,10 +2851,12 @@ Args:
 > (1) load: Load device id in format of (bus, ickt).  
 > (2) model_type: String of model type.  
 > (3) par_name: String of parameter name.  
+
 Rets:  
 > (1) Value of parameter  
 > Tips:  
 > If model type or parameter name is not supported, 0.0 is returned.  
+
 Example: N/A  
 ```python
 ```
@@ -2461,10 +2869,12 @@ Args:
 > (2) model_type: String of model type.  
 > (3) par_name: String of parameter name.  
 > (4) value: Value of parameter.  
+
 Rets: N/A  
 > Tips:  
 > If model type or parameter name is not supported, nothing will be changed.  
 > If value is not a number, function may malfunction and package may exit with error.  
+
 Example: N/A  
 ```python
 ```
@@ -2475,10 +2885,12 @@ Description: Get load related model parameter pair.
 Args:  
 > (1) load: Load device id in format of (bus, ickt).  
 > (2) model_type: String of model type.  
+
 Rets:  
 > (1) Tuple of parameter name and value pairs. Each parameter name and value pair is in format of (string of parameter name, value of parameter).  
 > Tips:  
 > If model type is not supported, empty tuple is returned.  
+
 Example: N/A  
 ```python
 ```
@@ -2489,10 +2901,12 @@ Description: Get transmission line related model name.
 Args:  
 > (1) line: Transmission line device id in format of (ibus, jbus, ickt).  
 > (2) model_type: String of model type.  
+
 Rets:  
 > (1) String of model name.  
 > Tips:  
 > If model type is not supported, empty string is returned.  
+
 Example: N/A  
 ```python
 ```
@@ -2504,10 +2918,12 @@ Args:
 > (1) line: Transmission line device id in format of (ibus, jbus, ickt).  
 > (2) model_type: String of model type.  
 > (3) par_name: String of parameter name.  
+
 Rets:  
 > (1) Value of parameter  
 > Tips:  
 > If model type or parameter name is not supported, 0.0 is returned.  
+
 Example: N/A  
 ```python
 ```
@@ -2520,10 +2936,12 @@ Args:
 > (2) model_type: String of model type.  
 > (3) par_name: String of parameter name.  
 > (4) value: Value of parameter.  
+
 Rets: N/A  
 > Tips:  
 > If model type or parameter name is not supported, nothing will be changed.  
 > If value is not a number, function may malfunction and package may exit with error.  
+
 Example: N/A  
 ```python
 ```
@@ -2534,10 +2952,12 @@ Description: Get transmission line related model parameter pair.
 Args:  
 > (1) line: Transmission line device id in format of (ibus, jbus, ickt).  
 > (2) model_type: String of model type.  
+
 Rets:  
 > (1) Tuple of parameter name and value pairs. Each parameter name and value pair is in format of (string of parameter name, value of parameter).  
 > Tips:  
 > If model type is not supported, empty tuple is returned.  
+
 Example: N/A  
 ```python
 ```
@@ -2548,10 +2968,12 @@ Description: Get HVDC link related model name.
 Args:  
 > (1) hvdc: HVDC link device id in format of (ibus, jbus, ickt).  
 > (2) model_type: String of model type.  
+
 Rets:  
 > (1) String of model name.  
 > Tips:  
 > If model type is not supported, empty string is returned.  
+
 Example: N/A  
 ```python
 ```
@@ -2563,10 +2985,12 @@ Args:
 > (1) hvdc: HVDC link device id in format of (ibus, jbus, ickt).  
 > (2) model_type: String of model type.  
 > (3) par_name: String of parameter name.  
+
 Rets:  
 > (1) Value of parameter  
 > Tips:  
 > If model type or parameter name is not supported, 0.0 is returned.  
+
 Example: N/A  
 ```python
 ```
@@ -2579,10 +3003,12 @@ Args:
 > (2) model_type: String of model type.  
 > (3) par_name: String of parameter name.  
 > (4) value: Value of parameter.  
+
 Rets: N/A  
 > Tips:  
 > If model type or parameter name is not supported, nothing will be changed.  
 > If value is not a number, function may malfunction and package may exit with error.  
+
 Example: N/A  
 ```python
 ```
@@ -2593,10 +3019,12 @@ Description: Get HVDC link related model parameter pair.
 Args:  
 > (1) hvdc: HVDC link device id in format of (ibus, jbus, ickt).  
 > (2) model_type: String of model type.  
+
 Rets:  
 > (1) Tuple of parameter name and value pairs. Each parameter name and value pair is in format of (string of parameter name, value of parameter).  
 > Tips:  
 > If model type is not supported, empty tuple is returned.  
+
 Example: N/A  
 ```python
 ```
@@ -2606,8 +3034,10 @@ Format: get_generator_governor_pmax(gen)
 Description: Get generator pmax in MW from turbine governor model.  
 Args:  
 > (1) gen: generator id in format of (ibus, ickt)  
+
 Rets:  
 > (1) Pmax in MW  
+
 Example: N/A  
 ```python
 ```
@@ -2617,8 +3047,10 @@ Format: get_generator_governor_pmin(gen)
 Description: Get generator pmin in MW from turbine governor model.  
 Args:  
 > (1) gen: generator id in format of (ibus, ickt)  
+
 Rets:  
 > (1) Pmin in MW  
+
 Example: N/A  
 ```python
 ```
@@ -2628,8 +3060,10 @@ Format: get_generator_governor_up_spinning_reserve(gen)
 Description: Get up spinning reserve of generator.  
 Args:  
 > (1) gen: generator id in format of (ibus, ickt)  
+
 Rets:  
 > (1) up spinning reserve in MW  
+
 Example: N/A  
 ```python
 ```
@@ -2639,8 +3073,10 @@ Format: get_generator_governor_down_spinning_reserve(gen)
 Description: Get down spinning reserve of generator.  
 Args:  
 > (1) gen: generator id in format of (ibus, ickt)  
+
 Rets:  
 > (1) down spinning reserve in MW  
+
 Example: N/A  
 ```python
 ```
@@ -2651,8 +3087,10 @@ Description: Get up spinning reserve of generators in area.
 Args:  
 > (1) area: area number, default is 0  
 > (2) zone: zone number, default is 0  
+
 Rets:  
 > (1) total up spinning reserve in MW  
+
 Example: N/A  
 ```python
 ```
@@ -2663,8 +3101,10 @@ Description: Get down spinning reserve of generators in area.
 Args:  
 > (1) area: area number, default is 0  
 > (2) zone: zone number, default is 0  
+
 Rets:  
 > (1) total down spinning reserve in MW  
+
 Example: N/A  
 ```python
 ```
@@ -2675,8 +3115,10 @@ Description: Get total pmax of generators in area and zone.
 Args:  
 > (1) area: area number, default is 0  
 > (2) zone: zone number, default is 0  
+
 Rets:  
 > (1) total pmax in MW  
+
 Example: N/A  
 ```python
 ```
@@ -2687,8 +3129,10 @@ Description: Get total pmin of generators in area and zone.
 Args:  
 > (1) area: area number, default is 0  
 > (2) zone: zone number, default is 0  
+
 Rets:  
 > (1) total pmin in MW  
+
 Example: N/A  
 ```python
 ```
@@ -2699,11 +3143,13 @@ Description: Get powerflow solver configuration parameter.
 Args:  
 > (1) par_type: String of parameter type. Choose one from {"I", "F", "D", "S", "B"}.  
 > (2) par_name: String of parameter name.  
+
 Rets:  
 > (1) Value of parameter.  
 > Tips:  
 > The par_type meaning: "I": integer number, "F" or "D": float number, "S": string, "B": boolean data.  
 > The type of given parameter MUST be consistent with the given parameter type. Otherwise, 0, 0.0, "", or False will be returned.  
+
 Example: N/A  
 ```python
 ```
@@ -2715,10 +3161,12 @@ Args:
 > (1) par_type: String of parameter type. Choose one from {"I", "F", "D", "S", "B"}.  
 > (2) par_name: String of parameter name.  
 > (3) value: Value of parameter.  
+
 Rets: N/A  
 > Tips:  
 > The par_type meaning: "I": integer number, "F" or "D": float number, "S": string, "B": boolean data.  
 > The type of given parameter MUST be consistent with the given parameter type. Otherwise, nothing will be changed.  
+
 Example: N/A  
 ```python
 ```
@@ -2727,7 +3175,9 @@ Example: N/A
 Format: show_powerflow_solver_configuration()  
 Description: Show powerflow solver configuration. Report is sent to log.  
 Args: N/A  
+
 Rets: N/A  
+
 Example: N/A  
 ```python
 ```
@@ -2737,7 +3187,9 @@ Format: solve_powerflow(method)
 Description: Solve powerflow.  
 Args:  
 > (1) method: String of powerflow solution method. Should be one of {"NR", "PQ"}  
+
 Rets: N/A  
+
 Example: N/A  
 ```python
 ```
@@ -2746,8 +3198,10 @@ Example: N/A
 Format: is_powerflow_converged()  
 Description: Check if powerflow is converged or not.  
 Args: N/A  
+
 Rets:  
 > (1) Boolean value. True for converged, False for not converged.  
+
 Example: N/A  
 ```python
 ```
@@ -2756,10 +3210,12 @@ Example: N/A
 Format: get_powerflow_loss()  
 Description: Get active power loss of solved powerflow.  
 Args: N/A  
+
 Rets:  
 > (1) System power loss in MW.  
 > Tips:  
 > If powerflow is not converged, the return result is meaningless.  
+
 Example: N/A  
 ```python
 ```
@@ -2768,7 +3224,9 @@ Example: N/A
 Format: show_powerflow_result()  
 Description: Show powerflow result in log.  
 Args: N/A  
+
 Rets: N/A  
+
 Example: N/A  
 ```python
 ```
@@ -2778,9 +3236,11 @@ Format: save_powerflow_result(file)
 Description: Save powerflow result to file.  
 Args:  
 > (1) file: String of target file name.  
+
 Rets: N/A  
 > Tips:  
 > The result exported by save_powerflow_result() is briefer than that exported by save_extended_powerflow_result().  
+
 Example: N/A  
 ```python
 ```
@@ -2790,9 +3250,11 @@ Format: save_extended_powerflow_result(file)
 Description: Save extended powerflow result to file.  
 Args:  
 > (1) file: String of target file name.  
+
 Rets: N/A  
 > Tips:  
 > The result exported by save_extended_powerflow_result() is more detailed than that exported by save_powerflow_result().  
+
 Example: N/A  
 ```python
 ```
@@ -2802,7 +3264,9 @@ Format: save_jacobian_matrix(file)
 Description: Save jacobian matrix of powerflow solver to file.  
 Args:  
 > (1) file: String of target file name.  
+
 Rets: N/A  
+
 Example: N/A  
 ```python
 ```
@@ -2811,7 +3275,9 @@ Example: N/A
 Format: build_network_Y_matrix()  
 Description: Build newwork complex Y matrix for powerflow solution.  
 Args: N/A  
+
 Rets: N/A  
+
 Example: N/A  
 ```python
 ```
@@ -2820,7 +3286,9 @@ Example: N/A
 Format: build_decoupled_network_B_matrix()  
 Description: Build newwork real B' and B" matrix for decoupled powerflow solution.  
 Args: N/A  
+
 Rets: N/A  
+
 Example: N/A  
 ```python
 ```
@@ -2829,9 +3297,11 @@ Example: N/A
 Format: build_dc_network_B_matrix()  
 Description: Build newwork real B matrix for DC powerflow solution.  
 Args: N/A  
+
 Rets: N/A  
 > Tips:  
 > DC powerflow solution is not supported.  
+
 Example: N/A  
 ```python
 ```
@@ -2840,9 +3310,11 @@ Example: N/A
 Format: build_dynamic_network_Y_matrix()  
 Description: Build newwork complex Y matrix for dynamic simulation.  
 Args: N/A  
+
 Rets: N/A  
 > Tips:  
 > The faults and source impedance are included in the Y matrix.  
+
 Example: N/A  
 ```python
 ```
@@ -2851,7 +3323,9 @@ Example: N/A
 Format: build_network_Z_matrix()  
 Description: Build newwork complex Z matrix.  
 Args: N/A  
+
 Rets: N/A  
+
 Example: N/A  
 ```python
 ```
@@ -2862,7 +3336,9 @@ Description: Save newwork complex Y matrix to file.
 Args:  
 > (1) file: String of target file name of sparse Y matrix. If export_full is True, then 'full_' is appended to the head of file name for full matrix.  
 > (2) export_full: boolean. False for saving only the sparse network matrix. True for saving both sparse and full network matrix.  
+
 Rets: N/A  
+
 Example:  
 ```python
 simulator.save_network_Y_matrix("y.csv") # save only sparse matrix to y.csv  
@@ -2874,7 +3350,9 @@ Format: save_decoupled_network_B_matrix(file)
 Description: Save newwork decoupled real B' and B" matrix to file.  
 Args:  
 > (1) file: String of target file name.  
+
 Rets: N/A  
+
 Example: N/A  
 ```python
 ```
@@ -2884,7 +3362,9 @@ Format: save_dc_network_B_matrix(file)
 Description: Save newwork real DC B matrix to file.  
 Args:  
 > (1) file: String of target file name.  
+
 Rets: N/A  
+
 Example: N/A  
 ```python
 ```
@@ -2894,7 +3374,9 @@ Format: save_dynamic_network_Y_matrix(file)
 Description: Save newwork dynamic complex Y matrix to file.  
 Args:  
 > (1) file: String of target file name.  
+
 Rets: N/A  
+
 Example: N/A  
 ```python
 ```
@@ -2904,7 +3386,9 @@ Format: save_network_Z_matrix(file)
 Description: Save newwork complex Z matrix to file.  
 Args:  
 > (1) file: String of target file name.  
+
 Rets: N/A  
+
 Example: N/A  
 ```python
 ```
@@ -2915,11 +3399,13 @@ Description: Get dynamic simulator configuration parameter.
 Args:  
 > (1) par_type: String of parameter type. Choose one from {"I", "F", "D", "S", "B"}.  
 > (2) par_name: String of parameter name.  
+
 Rets:  
 > (1) Value of parameter.  
 > Tips:  
 > The par_type meaning: "I": integer number, "F" or "D": float number, "S": string, "B": boolean data.  
 > The type of given parameter MUST be consistent with the given parameter type. Otherwise, 0, 0.0, "", or False will be returned.  
+
 Example: N/A  
 ```python
 ```
@@ -2931,10 +3417,12 @@ Args:
 > (1) par_type: String of parameter type. Choose one from {"I", "F", "D", "S", "B"}.  
 > (2) par_name: String of parameter name.  
 > (3) value: Value of parameter.  
+
 Rets: N/A  
 > Tips:  
 > The par_type meaning: "I": integer number, "F" or "D": float number, "S": string, "B": boolean data.  
 > The type of given parameter MUST be consistent with the given parameter type. Otherwise, nothing will be changed  
+
 Example: N/A  
 ```python
 ```
@@ -2943,8 +3431,10 @@ Example: N/A
 Format: get_dynamic_simulator_output_file()  
 Description: Get dynamic simulator output file name.  
 Args: N/A  
+
 Rets:  
 > (1) String of output file name.  
+
 Example: N/A  
 ```python
 ```
@@ -2954,7 +3444,9 @@ Format: set_dynamic_simulator_output_file(file)
 Description: Set dynamic simulator output file name.  
 Args:  
 > (1) file: String of output file name.  
+
 Rets: N/A  
+
 Example: N/A  
 ```python
 ```
@@ -2963,8 +3455,10 @@ Example: N/A
 Format: get_dynamic_simulation_time_step()  
 Description: Get dynamic simulation time step.  
 Args: N/A  
+
 Rets:  
 > (1) Value of dynamic simulation time step in seconds.  
+
 Example: N/A  
 ```python
 ```
@@ -2974,10 +3468,12 @@ Format: set_dynamic_simulation_time_step(step)
 Description: Set dynamic simulation time step.  
 Args:  
 > (1) step: Dynamic simulation time step in seconds.  
+
 Rets: N/A  
 > Tips:  
 > The time step MUST be less than 1/2 of the least time constant of all dynamic models. It is general practice to set time step to 1/4 of the least time constant.  
 > Run check_least_dynamic_time_constants() to report the least time constants.  
+
 Example: N/A  
 ```python
 ```
@@ -2986,7 +3482,9 @@ Example: N/A
 Format: show_dynamic_simulation_configuration()  
 Description: Show dynamic simulation configuration. Report is sent to log.  
 Args: N/A  
+
 Rets: N/A  
+
 Example: N/A  
 ```python
 ```
@@ -2995,10 +3493,12 @@ Example: N/A
 Format: get_dynamic_simulation_time()  
 Description: Get current dynamic simulation time.  
 Args: N/A  
+
 Rets:  
 > (1) Value of dynamic simulation time in seconds.  
 > Tips:  
 > In STEPS, the minimum simulation time is -2*simulation time step.  
+
 Example: N/A  
 ```python
 ```
@@ -3007,9 +3507,11 @@ Example: N/A
 Format: clear_meters()  
 Description: Clear all meters in the current simulator.  
 Args: N/A  
+
 Rets: N/A  
 > Tips:  
 > If STEPS() is created with is_default=True, this api can help to clear all meters to avoid adding duplicate meters.  
+
 Example: N/A  
 ```python
 ```
@@ -3019,6 +3521,7 @@ Format: prepare_meters(device_type)
 Description: Automatically prepare general meters of all devices of specific device type.  
 Args:  
 > (1) device_type: String of device type.  
+
 Rets: N/A  
 > Tips:  
 > The device type should be one of {"ALL", "BUS", "GENERATOR", "WT GENERATOR", "PV UNIT", "ENERGY STORAGE", "LOAD", "LINE", "TRANSFORMER", "HVDC", "EQUIVALENT DEVICE"}.  
@@ -3034,6 +3537,7 @@ Rets: N/A
 > DYNAMIC_SIMULATOR::prepare_transformer_related_meters()  
 > DYNAMIC_SIMULATOR::prepare_hvdc_related_meters()  
 > DYNAMIC_SIMULATOR::prepare_equivalent_device_related_meters()  
+
 Example: N/A  
 ```python
 ```
@@ -3044,10 +3548,12 @@ Description: Prepare specific bus meter.
 Args:  
 > (1) bus: Bus number.  
 > (2) meter_type: String of bus type.  
+
 Rets: N/A  
 > Tips:  
 > For the supported meter types, see implementation of the following function of STEPS:  
 > DYNAMIC_SIMULATOR::prepare_bus_related_meter()  
+
 Example: N/A  
 ```python
 ```
@@ -3059,10 +3565,12 @@ Args:
 > (1) generator: Generator device id in format of (bus, ickt).  
 > (2) meter_type: String of bus type.  
 > (3) var_name: String of internal variable name. Only valid when meter type is internal variable of dynamic models.  
+
 Rets: N/A  
 > Tips:  
 > For the supported meter types, see implementation of the following function of STEPS:  
 > DYNAMIC_SIMULATOR::prepare_generator_related_meter()  
+
 Example: N/A  
 ```python
 ```
@@ -3074,10 +3582,12 @@ Args:
 > (1) generator: Wind turbine generator device id in format of (bus, ickt).  
 > (2) meter_type: String of bus type.  
 > (3) var_name: String of internal variable name. Only valid when meter type is internal variable of dynamic models.  
+
 Rets: N/A  
 > Tips:  
 > For the supported meter types, see implementation of the following function of STEPS:  
 > DYNAMIC_SIMULATOR::prepare_wt_generator_related_meter()  
+
 Example: N/A  
 ```python
 ```
@@ -3089,10 +3599,12 @@ Args:
 > (1) pvunit: PV unit device id in format of (bus, ickt).  
 > (2) meter_type: String of bus type.  
 > (3) var_name: String of internal variable name. Only valid when meter type is internal variable of dynamic models.  
+
 Rets: N/A  
 > Tips:  
 > For the supported meter types, see implementation of the following function of STEPS:  
 > DYNAMIC_SIMULATOR::prepare_pv_unit_related_meter()  
+
 Example: N/A  
 ```python
 ```
@@ -3104,10 +3616,12 @@ Args:
 > (1) estorage: Energy storage device id in format of (bus, ickt).  
 > (2) meter_type: String of bus type.  
 > (3) var_name: String of internal variable name. Only valid when meter type is internal variable of dynamic models.  
+
 Rets: N/A  
 > Tips:  
 > For the supported meter types, see implementation of the following function of STEPS:  
 > DYNAMIC_SIMULATOR::prepare_energy_storage_related_meter()  
+
 Example: N/A  
 ```python
 ```
@@ -3119,10 +3633,12 @@ Args:
 > (1) load: Load device id in format of (bus, ickt).  
 > (2) meter_type: String of bus type.  
 > (3) var_name: String of internal variable name. Only valid when meter type is internal variable of dynamic models.  
+
 Rets: N/A  
 > Tips:  
 > For the supported meter types, see implementation of the following function of STEPS:  
 > DYNAMIC_SIMULATOR::prepare_load_related_meter()  
+
 Example: N/A  
 ```python
 ```
@@ -3135,10 +3651,12 @@ Args:
 > (2) meter_type: String of bus type.  
 > (3) side: String of line side. One of {"SENDING", "RECEIVING"} or {"S", "R"}.  
 > (4) var_name: String of internal variable name. Only valid when meter type is internal variable of dynamic models.  
+
 Rets: N/A  
 > Tips:  
 > For the supported meter types, see implementation of the following function of STEPS:  
 > DYNAMIC_SIMULATOR::prepare_line_related_meter()  
+
 Example: N/A  
 ```python
 ```
@@ -3151,11 +3669,13 @@ Args:
 > (2) meter_type: String of bus type.  
 > (3) side: String of transformer side. One of {"PRIMARY", "SECONDARY", "TERTIARY"} or {"P", "S", "T"}.  
 > (4) var_name: String of internal variable name. Only valid when meter type is internal variable of dynamic models.  
+
 Rets: N/A  
 > Tips:  
 > kbus can be omitted if kbus=0, a.k.a., (ibus, jbus, 0, ickt) can be simplified as (ibus, jbus, ickt).  
 > For the supported meter types, see implementation of the following function of STEPS:  
 > DYNAMIC_SIMULATOR::prepare_transformer_related_meter()  
+
 Example: N/A  
 ```python
 ```
@@ -3168,10 +3688,12 @@ Args:
 > (2) meter_type: String of bus type.  
 > (3) side: String of converter side. One of {"RECTIFIER", "INVERTER"} or {"R", "I"}.  
 > (4) var_name: String of internal variable name. Only valid when meter type is internal variable of dynamic models.  
+
 Rets: N/A  
 > Tips:  
 > For the supported meter types, see implementation of the following function of STEPS:  
 > DYNAMIC_SIMULATOR::prepare_hvdc_related_meter()  
+
 Example: N/A  
 ```python
 ```
@@ -3183,10 +3705,12 @@ Args:
 > (1) edevice: Equivalent device device id in format of (bus, ickt).  
 > (2) meter_type: String of bus type.  
 > (3) var_name: String of internal variable name. Only valid when meter type is internal variable of dynamic models.  
+
 Rets: N/A  
 > Tips:  
 > For the supported meter types, see implementation of the following function of STEPS:  
 > DYNAMIC_SIMULATOR::prepare_equivalent_device_related_meter()  
+
 Example: N/A  
 ```python
 ```
@@ -3195,7 +3719,9 @@ Example: N/A
 Format: start_dynamic_simulation()  
 Description: Start dynamic simulation. Dynamic initialization is performed.  
 Args: N/A  
+
 Rets: N/A  
+
 Example: N/A  
 ```python
 ```
@@ -3204,7 +3730,9 @@ Example: N/A
 Format: stop_dynamic_simulation()  
 Description: Stop dynamic simulation. No further dynamic simulation should be performed once dynamic simulation is stopped.  
 Args: N/A  
+
 Rets: N/A  
+
 Example: N/A  
 ```python
 ```
@@ -3214,9 +3742,11 @@ Format: run_dynamic_simulation_to_time(time)
 Description: Run dynamic simulation to time.  
 Args:  
 > (1) time: Time in second.  
+
 Rets: N/A  
 > Tips:  
 > The input time is the time when the dynamic simulation is paused. For example, if the current dynamic simulation time returned from get_dynamic_simulation_time() is 1.0s, and the returned time of get_dynamic_simulation_time() will become 1.5s after run_dynamic_simulation_to_time(1.5) is called.  
+
 Example: N/A  
 ```python
 ```
@@ -3225,7 +3755,9 @@ Example: N/A
 Format: run_a_step()  
 Description: Run a dynamic simulation step. The dynamic simulation time is increased by one time step once the function is called.  
 Args: N/A  
+
 Rets: N/A  
+
 Example: N/A  
 ```python
 ```
@@ -3235,11 +3767,13 @@ Format: is_system_angular_stable()
 Description: Check if the system is angular stable or not. It is only VALID when system rotor angle stability surveillance flag is enabled.  
 If the surveillance flag is not enabled, True is always returned.  
 Args: N/A  
+
 Rets:  
 > (1) flag: True if system is angular stable, and False if unstable.  
 > Tips:  
 > If the surveillance flag is enabled, False is returned if the maximum rotor angle difference in any island exceeds the threshold.  
 > Other, True is returned.  
+
 Example: N/A  
 ```python
 ```
@@ -3249,10 +3783,12 @@ Format: get_user_meter_value(index)
 Description: Return value of user meter in dynamic simulator.  
 Args:  
 > (1) index: meter index, starting from 1.  
+
 Rets:  
 > (1) value: meter value. If index is invalid, 0 is returned.  
 > Tips:  
 > The meter index can be found in log file when calling start_dynamic_simulation()  
+
 Example:  
 ```python
 index = 1  
@@ -3273,10 +3809,12 @@ Args:
 > "ELAPSED TIME OF INTEGRATION IN MS"  
 > "ELAPSED TIME OF NETWORK SOLUTION IN MS"  
 > "TOTAL ELAPSED TIME IN MS"  
+
 Rets:  
 > (1) value: meter value. If meter name is invalid, 0 is returned.  
 > Tips:  
 > N/A  
+
 Example:  
 ```python
 value = simulator.get_basic_meter_value("DAE ITERATION")  
@@ -3290,11 +3828,13 @@ Args:
 > (1) bus: Bus number.  
 > (2) fault_type: String of fault type. Currently, only "THREE PHASE FAULT" is supported.  
 > (3) fault_shunt: tuple of complex per unit fault shunt in the form of (g, b). the shunt is g+jb  
+
 Rets: N/A  
 > Tips:  
 > The fault shunt is represented as conductance and susceptance based on system base power and bus base voltage.  
 > The susceptance is usually set as NEGATIVE to mimic the voltage drop due to fault.  
 > The absolute value of the fault shunt should not be too great. Otherwise, network solution may fail to converge. Typically, |b|<1e6.  
+
 Example:  
 ```python
 bus = 1  
@@ -3308,7 +3848,9 @@ Description: Clear bus fault without tripping bus.
 Args:  
 > (1) bus: Bus number.  
 > (2) fault_type: String of fault type. Currently, only "THREE PHASE FAULT" is supported.  
+
 Rets: N/A  
+
 Example:  
 ```python
 bus = 1  
@@ -3322,7 +3864,9 @@ Format: trip_bus(bus)
 Description: Trip bus. All devices connecting to the bus are disconnected.  
 Args:  
 > (1) bus: Bus number.  
+
 Rets: N/A  
+
 Example:  
 ```python
 bus = 1  
@@ -3337,6 +3881,7 @@ Args:
 > (2) fault_type: String of fault type. Currently, only "THREE PHASE FAULT" is supported.  
 > (3) fault_location: Relative fault location to ibus.  
 > (4) fault_shunt: tuple of complex per unit fault shunt in the form of (g, b). the shunt is g+jb  
+
 Rets: N/A  
 > Tips:  
 > The fault location should be in the range of [0, 1.0], including 0 and 1.0. It represent the relative location of the fault on the line to the ibus.  
@@ -3345,6 +3890,7 @@ Rets: N/A
 > The susceptance is usually set as NEGATIVE to mimic the voltage drop due to fault.  
 > The absolute value of the fault shunt should not be too great. Otherwise, network solution may fail to converge. Typically, |b|<1e6.  
 > Multiple faults are supported on single line at different fault locations.  
+
 Example:  
 ```python
 line = (1, 2, "1#")  
@@ -3360,10 +3906,12 @@ Args:
 > (1) line: Transmission line device id in format of (ibus, jbus, ickt).  
 > (2) fault_type: String of fault type. Currently, only "THREE PHASE FAULT" is supported.  
 > (3) fault_location: Relative fault location to ibus.  
+
 Rets: N/A  
 > Tips:  
 > The fault location should be in the range of [0, 1.0], including 0 and 1.0. It represent the relative location of the fault on the line to the ibus.  
 > For example, 0.5 means the fault at the middle of the line will be cleared. 0 means the fault at ibus will be cleared. 1.0 means the fault at jbus will be cleared.  
+
 Example:  
 ```python
 line = (1, 2, "1#")  
@@ -3378,7 +3926,9 @@ Format: trip_line(line)
 Description: Trip transmission line. Breakers at the two sides of the line are both tripped.  
 Args:  
 > (1) line: Transmission line device id in format of (ibus, jbus, ickt).  
+
 Rets: N/A  
+
 Example:  
 ```python
 line = (1, 2, "1#")  
@@ -3391,10 +3941,12 @@ Description: Trip transmission line breaker at specific side.
 Args:  
 > (1) line: Transmission line device id in format of (ibus, jbus, ickt).  
 > (2) side: String of transmission line side. One of {"SENDING", "RECEIVING"} or {"S", "R"}.  
+
 Rets: N/A  
 > Tips:  
 > The sending side bus is not necessarily ibus. The receiving bus is not necessarily jbus.  
 > It is up to the user to check which side to trip.  
+
 Example:  
 ```python
 line = (1, 2, "1#")  
@@ -3407,7 +3959,9 @@ Format: close_line(line)
 Description: Close transmission line. Breakers at the two sides of the line are both closed.  
 Args:  
 > (1) line: Transmission line device id in format of (ibus, jbus, ickt).  
+
 Rets: N/A  
+
 Example:  
 ```python
 line = (1, 2, "1#")  
@@ -3420,10 +3974,12 @@ Description: Close transmission line breaker at specific side.
 Args:  
 > (1) line: Transmission line device id in format of (ibus, jbus, ickt).  
 > (2) side: String of transmission line side. One of {"SENDING", "RECEIVING"} or {"S", "R"}.  
+
 Rets: N/A  
 > Tips:  
 > The sending side bus is not necessarily ibus. The receiving bus is not necessarily jbus.  
 > It is up to the user to check which side to close.  
+
 Example:  
 ```python
 line = (1, 2, "1#")  
@@ -3436,9 +3992,11 @@ Format: trip_transformer(transformer)
 Description: Trip transformer. Breakers at the two or three winding sides of the transformer are all tripped.  
 Args:  
 > (1) transformer: Transformer device id in format of (ibus, jbus, ickt) or (ibus, jbus, kbus, ickt).  
+
 Rets: N/A  
 > Tips:  
 > kbus can be omitted if kbus=0, a.k.a., (ibus, jbus, 0, ickt) can be simplified as (ibus, jbus, ickt).  
+
 Example:  
 ```python
 trans = (1, 2, 3, "1#")  
@@ -3453,11 +4011,13 @@ Description: Trip transformer breaker at specific side.
 Args:  
 > (1) transformer: Transformer device id in format of (ibus, jbus, ickt) or (ibus, jbus, kbus, ickt).  
 > (2) side: String of transformer winding side. One of {"PRIMARY", "SECONDARY", "TERTIARY"} or {"P", "S", "T"}.  
+
 Rets: N/A  
 > Tips:  
 > kbus can be omitted if kbus=0, a.k.a., (ibus, jbus, 0, ickt) can be simplified as (ibus, jbus, ickt).  
 > The primary side bus is not necessarily ibus. The secondary bus is not necessarily jbus. The tertiary bus is not necessarily kbus.  
 > It is up to the user to check which side to trip.  
+
 Example:  
 ```python
 trans = (1, 2, 3, "1#")  
@@ -3474,9 +4034,11 @@ Format: close_transformer(transformer)
 Description: Close transformer. Breakers at the two or three winding sides of the transformer are all closed.  
 Args:  
 > (1) transformer: Transformer device id in format of (ibus, jbus, ickt) or (ibus, jbus, kbus, ickt).  
+
 Rets: N/A  
 > Tips:  
 > kbus can be omitted if kbus=0, a.k.a., (ibus, jbus, 0, ickt) can be simplified as (ibus, jbus, ickt).  
+
 Example:  
 ```python
 trans = (1, 2, 3, "1#")  
@@ -3491,11 +4053,13 @@ Description: Close transformer breaker at specific side.
 Args:  
 > (1) transformer: Transformer device id in format of (ibus, jbus, ickt) or (ibus, jbus, kbus, ickt).  
 > (2) side: String of transformer winding side. One of {"PRIMARY", "SECONDARY", "TERTIARY"} or {"P", "S", "T"}.  
+
 Rets: N/A  
 > Tips:  
 > kbus can be omitted if kbus=0, a.k.a., (ibus, jbus, 0, ickt) can be simplified as (ibus, jbus, ickt).  
 > The primary side bus is not necessarily ibus. The secondary bus is not necessarily jbus. The tertiary bus is not necessarily kbus.  
 > It is up to the user to check which side to close.  
+
 Example:  
 ```python
 trans = (1, 2, 3, "1#")  
@@ -3512,7 +4076,9 @@ Format: trip_generator(generator)
 Description: Trip generator.  
 Args:  
 > (1) generator: Generator device id in format of (bus, ickt).  
+
 Rets: N/A  
+
 Example:  
 ```python
 gen = (1, "#1")  
@@ -3525,11 +4091,13 @@ Description: Shed generator by percent.
 Args:  
 > (1) generator: Generator device id in format of (bus, ickt).  
 > (2) percent: Per unit percent of the generator to shed.  
+
 Rets: N/A  
 > Tips:  
 > The percent is USUALLY in range [0, 1.0] including 0 and 1.0. If percent=0.0, generator is not shed at all. If percent=1.0, the generator will be tripped.  
 > The percent CAN be set as negative to mimic increase of generation. But it is rarely used.  
 > If a generator with MBASE=100MVA is shed by 0.2, its MBASE becomes 80MVA. If it is then shed by 0.3, its MBASE becomes 56MVA.  
+
 Example:  
 ```python
 gen = (1, "#1")  
@@ -3543,9 +4111,11 @@ Description: Trip wind turbine generator.
 Args:  
 > (1) generator: Wind turbine generator device id in format of (bus, ickt).  
 > (2) n: Number of lumped wind turbine generators to trip.  
+
 Rets: N/A  
 > Tips:  
 > The number of lunmped wind turbine generators should be less than the available lumped wind turbine generators.  
+
 Example:  
 ```python
 gen = (1, "#1")  
@@ -3559,11 +4129,13 @@ Description: Shed wind turbine generator by percent.
 Args:  
 > (1) generator: Wind turbine generator device id in format of (bus, ickt).  
 > (2) percent: Per unit percent of the wind turbine generator to shed.  
+
 Rets: N/A  
 > Tips:  
 > The percent is USUALLY in range [0, 1.0] including 0 and 1.0. If percent=0.0, wind turbine generator is not shed at all. If percent=1.0, the wind turbine generator will be totally tripped.  
 > The percent CAN be set as negative to mimic increase of wind turbine generation. But it is rarely used.  
 > If a wind turbine generator with MBASE=100MVA is shed by 0.2, its MBASE becomes 80MVA. If it is then shed by 0.3, its MBASE becomes 56MVA.  
+
 Example:  
 ```python
 gen = (1, "#1")  
@@ -3576,7 +4148,9 @@ Format: trip_load(load)
 Description: Trip load.  
 Args:  
 > (1) load: Load device id in format of (bus, ickt).  
+
 Rets: N/A  
+
 Example:  
 ```python
 load = (1, "#1")  
@@ -3588,7 +4162,9 @@ Format: close_load(load)
 Description: Close load.  
 Args:  
 > (1) load: Load device id in format of (bus, ickt).  
+
 Rets: N/A  
+
 Example:  
 ```python
 load = (1, "#1")  
@@ -3601,7 +4177,9 @@ Description: Scale load by percent.
 Args:  
 > (1) load: Load device id in format of (bus, ickt).  
 > (2) percent: Per unit percent of the load to scale. Positve for scaling up, and Negative for scaling down.  
+
 Rets: N/A  
+
 Example:  
 ```python
 load = (1, "#1")  
@@ -3614,7 +4192,9 @@ Format: scale_all_loads(percent)
 Description: Scale all loads by percent.  
 Args:  
 > (1) percent: Per unit percent of all loads to scale. Positve for scaling up, and Negative for scaling down.  
+
 Rets: N/A  
+
 Example:  
 ```python
 percent = 0.1  
@@ -3626,7 +4206,9 @@ Format: trip_fixed_shunt(shunt)
 Description: Trip fixed shunt.  
 Args:  
 > (1) shunt: Fixed shunt device id in format of (bus, ickt).  
+
 Rets: N/A  
+
 Example:  
 ```python
 shunt = (1, "#1")  
@@ -3638,7 +4220,9 @@ Format: close_fixed_shunt(shunt)
 Description: Close fixed shunt.  
 Args:  
 > (1) shunt: Fixed shunt device id in format of (bus, ickt).  
+
 Rets: N/A  
+
 Example:  
 ```python
 shunt = (1, "#1")  
@@ -3650,9 +4234,11 @@ Format: manually_bypass_hvdc(hvdc)
 Description: Manually bypass HVDC link.  
 Args:  
 > (1) hvdc: HVDC link device id in format of (ibus, jbus, ickt).  
+
 Rets: N/A  
 > Tips:  
 > The HVDC link won't recover unless manually_unbypass_hvdc() is called.  
+
 Example:  
 ```python
 hvdc = (1, 2, "DC Link 1")  
@@ -3664,9 +4250,11 @@ Format: manually_block_hvdc(hvdc)
 Description: Manually block HVDC link.  
 Args:  
 > (1) hvdc: HVDC link device id in format of (ibus, jbus, ickt).  
+
 Rets: N/A  
 > Tips:  
 > The HVDC link won't recover unless manually_unblock_hvdc() is called.  
+
 Example:  
 ```python
 hvdc = (1, 2, "DC Link 1")  
@@ -3678,7 +4266,9 @@ Format: manually_unbypass_hvdc(hvdc)
 Description: Manually unbypass HVDC link.  
 Args:  
 > (1) hvdc: HVDC link device id in format of (ibus, jbus, ickt).  
+
 Rets: N/A  
+
 Example:  
 ```python
 hvdc = (1, 2, "DC Link 1")  
@@ -3690,7 +4280,9 @@ Format: manually_unblock_hvdc(hvdc)
 Description: Manually unblock HVDC link.  
 Args:  
 > (1) hvdc: HVDC link device id in format of (ibus, jbus, ickt).  
+
 Rets: N/A  
+
 Example:  
 ```python
 hvdc = (1, 2, "DC Link 1")  
@@ -3702,8 +4294,10 @@ Format: get_generator_voltage_reference_in_pu(generator)
 Description: Get generator voltage reference of exciter model. If there is no exciter model for the generator, 0 will be returned.  
 Args:  
 > (1) generator: Generator device id in format of (bus, ickt).  
+
 Rets:  
 > (1) Voltage reference in pu.  
+
 Example:  
 ```python
 gen = (1, "#1")  
@@ -3715,8 +4309,10 @@ Format: get_generator_mechanical_power_reference_in_pu(generator)
 Description: Get generator mechanical power reference of turbine governor model. If there is no turbine governor model for the generator, 0 will be returned.  
 Args:  
 > (1) generator: Generator device id in format of (bus, ickt).  
+
 Rets:  
 > (1) Mechanical power reference in pu based on generator MBASE.  
+
 Example:  
 ```python
 gen = (1, "#1")  
@@ -3728,8 +4324,10 @@ Format: get_generator_mechanical_power_reference_in_MW(generator)
 Description: Get generator mechanical power reference of turbine governor model. If there is no turbine governor model for the generator, 0 will be returned.  
 Args:  
 > (1) generator: Generator device id in format of (bus, ickt).  
+
 Rets:  
 > (1) Mechanical power reference in MW.  
+
 Example:  
 ```python
 gen = (1, "#1")  
@@ -3742,7 +4340,9 @@ Description: Set generator voltage reference of exciter model. If there is no ex
 Args:  
 > (1) generator: Generator device id in format of (bus, ickt).  
 > (2) value: New voltage reference in pu.  
+
 Rets: N/A  
+
 Example:  
 ```python
 gen = (1, "#1")  
@@ -3757,7 +4357,9 @@ Description: Set generator mechanical power reference of turbine governor model.
 Args:  
 > (1) generator: Generator device id in format of (bus, ickt).  
 > (2) value: New mechanical power reference in pu based on generator MBASE.  
+
 Rets: N/A  
+
 Example:  
 ```python
 gen = (1, "#1")  
@@ -3772,7 +4374,9 @@ Description: Set generator mechanical power reference of turbine governor model.
 Args:  
 > (1) generator: Generator device id in format of (bus, ickt).  
 > (2) value: New mechanical power reference in MW.  
+
 Rets: N/A  
+
 Example:  
 ```python
 gen = (1, "#1")  
@@ -3786,8 +4390,10 @@ Format: get_generator_excitation_voltage_in_pu(generator)
 Description: Get generator excitation voltage.  
 Args:  
 > (1) generator: Generator device id in format of (bus, ickt).  
+
 Rets:  
 > (1) Excitation voltage in pu.  
+
 Example:  
 ```python
 gen = (1, "#1")  
@@ -3799,8 +4405,10 @@ Format: get_generator_mechanical_power_in_pu(generator)
 Description: Get generator mechanical power.  
 Args:  
 > (1) generator: Generator device id in format of (bus, ickt).  
+
 Rets:  
 > (1) Mechanical power in pu based on generator MBASE.  
+
 Example:  
 ```python
 gen = (1, "#1")  
@@ -3812,8 +4420,10 @@ Format: get_generator_mechanical_power_in_MW(generator)
 Description: Get generator mechanical power.  
 Args:  
 > (1) generator: Generator device id in format of (bus, ickt).  
+
 Rets:  
 > (1) Mechanical power in MW.  
+
 Example:  
 ```python
 gen = (1, "#1")  
@@ -3826,7 +4436,9 @@ Description: Set generator excitation voltage. If exciter model exists for the g
 Args:  
 > (1) generator: Generator device id in format of (bus, ickt).  
 > (2) value: New excitation voltage in pu.  
+
 Rets: N/A  
+
 Example:  
 ```python
 gen = (1, "#1")  
@@ -3841,7 +4453,9 @@ Description: Set generator mechanical power. If turbine governor model exists fo
 Args:  
 > (1) generator: Generator device id in format of (bus, ickt).  
 > (2) value: New mechanical power in pu based on generator MBASE.  
+
 Rets: N/A  
+
 Example:  
 ```python
 gen = (1, "#1")  
@@ -3856,7 +4470,9 @@ Description: Set generator mechanical power. If turbine governor model exists fo
 Args:  
 > (1) generator: Generator device id in format of (bus, ickt).  
 > (2) value: New mechanical power in MW.  
+
 Rets: N/A  
+
 Example:  
 ```python
 gen = (1, "#1")  
@@ -3870,8 +4486,10 @@ Format: get_hvdc_power_order_in_MW(hvdc)
 Description: Get HVDC link power order.  
 Args:  
 > (1) hvdc: HVDC link device id in format of (ibus, jbus, ickt).  
+
 Rets:  
 > (1) Power order in MW.  
+
 Example:  
 ```python
 hvdc = (1,2,"DC link 1")  
@@ -3884,7 +4502,9 @@ Description: Set HVDC link power order.
 Args:  
 > (1) hvdc: HVDC link device id in format of (ibus, jbus, ickt).  
 > (2) value: New power order in MW.  
+
 Rets: N/A  
+
 Example:  
 ```python
 hvdc = (1,2,"DC link 1")  
@@ -3892,3 +4512,4 @@ order = simulator.get_hvdc_power_order_in_MW(hvdc)
 new_order = order+100  
 simulator.set_hvdc_power_order_in_MW(hvdc, new_order)  
 ```
+
