@@ -8,8 +8,8 @@ Download the latest version of Python from *[Python official websit](https://www
 # Install stepspy
 You have 2 options to install stepspy:  
 1. Use Python **_pip_** utitlity to install it from [pypi](https://pypi.org/project/stepspy/). It can be invoked by one of the following commands:  
-1.1 pip install stepspy  
-1.2 python -m pip install stepspy
+`pip install stepspy`   
+`python -m pip install stepspy`
 2. Go to steps source codes, and go find the stepspy module at python/stepspy-current/stepspy. Just copy the codes to folder _site-packages_ of Python.
 
 # Install dynamic library
