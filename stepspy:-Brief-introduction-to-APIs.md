@@ -4,6 +4,9 @@ python extract_stepspy_apis.py
 python convert_stepspy_apis_to_markdown.py
 python convert_stepspy_apis_to_markdown_glance.py
 ``` 
+
+Click the following links to check API details.
+
 # Toolkit related APIs
 1. [set_encode](https://github.com/changgang/steps/wiki/stepspy:-Toolkit-related-APIs#set_encode)
 2. [get_encode](https://github.com/changgang/steps/wiki/stepspy:-Toolkit-related-APIs#get_encode)
