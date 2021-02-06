@@ -2,13 +2,10 @@ Welcome to the STEPS wiki! I will post usage of STEPS in the wiki step by step. 
 
 1. [How to build STEPS kernel](https://github.com/changgang/steps/wiki/How-to-build-STEPS-kernel)
 2. [How to install stepspy in Python](https://github.com/changgang/steps/wiki/How-to-install-stepspy-in-Python)
-3. [How to prepare configuration file](https://github.com/changgang/steps/wiki/How-to-prepare-configuration-file)
-4. [Brief Introduction to stepspy APIs](https://github.com/changgang/steps/wiki/Brief-introduction-to-stepspy-APIs)  
-From now on, if you find something like ```simulator.xxxxx```, it is assumed that the ```simulator``` is a STEPS simulator created with the following codes:   
-```python
-from stepspy import STEPS
-simulator = STEPS()
-```
-5. [How to create a simulator](https://github.com/changgang/steps/wiki/How-to-create-a-simulator)  
-
-[Examples](https://github.com/changgang/steps/wiki/examples)
+3. [Brief introduction to stepspy APIs](https://github.com/changgang/steps/wiki/Brief-introduction-to-stepspy-APIs)  
+4. [How to create a simulator](https://github.com/changgang/steps/wiki/How-to-create-a-simulator)  
+> If you find something like `simulator.xxx`, it is assumed that the `simulator` is a STEPS simulator created in [How to create a simulator](https://github.com/changgang/steps/wiki/How-to-create-a-simulator).  
+5. [How to configure device capacity](https://github.com/changgang/steps/wiki/How-to-prepare-configuration-file)
+6. [How to set up allowed maximum bus number](https://github.com/changgang/steps/wiki/How-to-set-up-allowed-maximum-bus-number)  
+7. [How to set up devices](https://github.com/changgang/steps/wiki/How-to-set-up-devices)  
+8. [Examples](https://github.com/changgang/steps/wiki/examples)
