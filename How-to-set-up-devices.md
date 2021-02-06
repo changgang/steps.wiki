@@ -1,4 +1,4 @@
-Current STEPS supports the following types of devices:  
+Currently STEPS supports the following types of devices:  
 1. BUS: AC bus
 2. GENERATOR: Synchronous generator
 3. WT_GENERATOR: Wind turbine generator
