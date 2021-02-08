@@ -38,7 +38,7 @@ simulator.add_bus(busnumber, busname, basevoltage)
 ```
 Remember, `busnumber`, `busname`, and `basevoltage` must be presented when building a new BUS object.
 
-Bus paremeters should be set up with API: [`set_bus_data`](Device-manipulation-related-APIs#set_bus_data).
+Bus paremeters should be set up with API: [`set_bus_data`](Device-data-manipulation-related-APIs#set_bus_data).
 
 ## Remove bus
 To remove an existing bus, use API [`remove_bus`](Device-manipulation-related-APIs#remove_bus):
@@ -61,7 +61,7 @@ simulator.add_generator(generator)
 ```
 Multiple generators can be added to the same bus with different identifier string.
 
-Generator paremeters should be set up with API: [`set_generator_data`](Device-manipulation-related-APIs#set_bus_data).
+Generator paremeters should be set up with API: [`set_generator_data`](Device-data-manipulation-related-APIs#set_bus_data).
 
 ## Remove generator
 To remove an existing generator, use API [`remove_generator`](Device-manipulation-related-APIs#remove_generator)
@@ -85,7 +85,7 @@ simulator.add_wt_generator(wtgenerator )
 ```
 Multiple wind turbine generators can be added to the same bus with different identifier string. Both wind turbine generator and synchronous generators can coexist at the same bus, but are usually modeled at different buses.
 
-Wind turbine generator paremeters should be set up with API: [`set_wt_generator_data`](Device-manipulation-related-APIs#set_bus_data).
+Wind turbine generator paremeters should be set up with API: [`set_wt_generator_data`](Device-data-manipulation-related-APIs#set_bus_data).
 
 ## Remove wind turbine generator
 To remove an existing wind turbine generator, use API [`remove_wt_generator`](Device-manipulation-related-APIs#remove_wt_generator)
@@ -110,7 +110,7 @@ simulator.add_pv_unit(pvunit)
 ```
 Multiple photovoltaic units can be added to the same bus with different identifier string. Wind turbine generator, photovoltaic units and synchronous generators can coexist at the same bus, but are usually modeled at different buses.
 
-Photovoltaic unit paremeters should be set up with API: [`set_pv_unit_data`](Device-manipulation-related-APIs#set_bus_data).
+Photovoltaic unit paremeters should be set up with API: [`set_pv_unit_data`](Device-data-manipulation-related-APIs#set_bus_data).
 
 ## Remove photovoltaic unit
 To remove an existing photovoltaic unit, use API [`remove_pv_unit`](Device-manipulation-related-APIs#remove_pv_unit)
@@ -135,7 +135,7 @@ simulator.add_energy_storage(es)
 ```
 Multiple energy storages can be added to the same bus with different identifier string. Wind turbine generator, photovoltaic units, energy storages and synchronous generators can coexist at the same bus, but are usually modeled at different buses.
 
-Energy storage paremeters should be set up with API: [`set_energy_storage_data`](Device-manipulation-related-APIs#set_bus_data).
+Energy storage paremeters should be set up with API: [`set_energy_storage_data`](Device-data-manipulation-related-APIs#set_bus_data).
 
 ## Remove energy storage
 To remove an existing energy storage, use API [`remove_energy_storage`](Device-manipulation-related-APIs#remove_energy_storage)
@@ -160,7 +160,7 @@ simulator.add_load(load)
 ```
 Multiple loads can be added to the same bus with different identifier string.
 
-Load paremeters should be set up with API: [`set_load_data`](Device-manipulation-related-APIs#set_bus_data).
+Load paremeters should be set up with API: [`set_load_data`](Device-data-manipulation-related-APIs#set_bus_data).
 
 ## Remove load
 To remove an existing load, use API [`remove_load`](Device-manipulation-related-APIs#remove_load)
@@ -185,7 +185,7 @@ simulator.add_fixed_shunt(shunt)
 ```
 Multiple fixed shunts can be added to the same bus with different identifier string.
 
-Fixed shunt paremeters should be set up with API: [`set_fixed_shunt_data`](Device-manipulation-related-APIs#set_bus_data).
+Fixed shunt paremeters should be set up with API: [`set_fixed_shunt_data`](Device-data-manipulation-related-APIs#set_bus_data).
 
 ## Remove fixed shunt
 To remove an existing fixed shunt, use API [`remove_fixed_shunt`](Device-manipulation-related-APIs#remove_fixed_shunt)
@@ -212,7 +212,7 @@ simulator.add_line(line)
 ```
 Multiple lines can be added to the same two buses with different identifier string.
 
-Line paremeters should be set up with API: [`set_line_data`](Device-manipulation-related-APIs#set_bus_data).
+Line paremeters should be set up with API: [`set_line_data`](Device-data-manipulation-related-APIs#set_bus_data).
 
 ## Remove line
 To remove an existing line, use API [`remove_line`](Device-manipulation-related-APIs#remove_line)
@@ -249,7 +249,7 @@ simulator.add_transformer(trans)
 ```
 Multiple transformers can be added to the same two or three buses with different identifier string.
 
-Transformer paremeters should be set up with API: [`set_transformer_data`](Device-manipulation-related-APIs#set_bus_data).
+Transformer paremeters should be set up with API: [`set_transformer_data`](Device-data-manipulation-related-APIs#set_bus_data).
 
 ## Remove transformer
 To remove an existing transformer, use API [`remove_transformer`](Device-manipulation-related-APIs#remove_transformer)
@@ -286,7 +286,7 @@ simulator.add_hvdc(hvdc)
 ```
 Multiple HVDC links can be added to the same two buses with different name string.
 
-HVDC paremeters should be set up with API: [`set_hvdc_data`](Device-manipulation-related-APIs#set_bus_data).
+HVDC paremeters should be set up with API: [`set_hvdc_data`](Device-data-manipulation-related-APIs#set_bus_data).
 
 ## Remove hvdc
 To remove an existing HVDC linke, use API [`remove_hvdc`](Device-manipulation-related-APIs#remove_hvdc)
@@ -310,7 +310,7 @@ areaname = "AREA B"
 simulator.add_area(areanumber, areaname)
 ```
 
-Area paremeters should be set up with API: [`set_area_data`](Device-manipulation-related-APIs#set_bus_data).
+Area paremeters should be set up with API: [`set_area_data`](Device-data-manipulation-related-APIs#set_bus_data).
 
 ## Remove area
 To remove an existing area, use API [`remove_area`](Device-manipulation-related-APIs#remove_area).
@@ -331,7 +331,7 @@ zonename = "ZONE B"
 simulator.add_zone(zonenumber, zonename)
 ```
 
-Zone paremeters should be set up with API: [`set_zone_data`](Device-manipulation-related-APIs#set_bus_data).
+Zone paremeters should be set up with API: [`set_zone_data`](Device-data-manipulation-related-APIs#set_bus_data).
 
 ## Remove zone
 To remove an existing zone, use API [`remove_zone`](Device-manipulation-related-APIs#remove_zone).
@@ -352,7 +352,7 @@ ownername = "OWNER B"
 simulator.add_owner(ownernumber, ownername)
 ```
 
-Owner paremeters should be set up with API: [`set_owner_data`](Device-manipulation-related-APIs#set_bus_data).
+Owner paremeters should be set up with API: [`set_owner_data`](Device-data-manipulation-related-APIs#set_bus_data).
 
 ## Remove owner
 To remove an existing owner, use API [`remove_owner`](Device-manipulation-related-APIs#remove_owner).
