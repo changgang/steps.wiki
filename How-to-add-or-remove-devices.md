@@ -10,7 +10,7 @@ Currently STEPS supports the following types of devices:
 8. LINE: AC transmission line, also used to represent breakers, series compensator
 9. TRANSFORMER: 2-winding and 3-winding transformer
 10. HVDC: Two terminal high voltage direct current transmission system
-11. EQUIVALENT_DEVICE: Equivalent device  
+11. EQUIVALENT_DEVICE: Equivalent device (not discussed here)  
 12. AREA: Area
 13. ZONE: Zone
 14. OWNER: Owner
