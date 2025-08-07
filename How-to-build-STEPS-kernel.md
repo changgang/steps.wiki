@@ -15,9 +15,10 @@ The compiler must support C++14. GCC of verion 4.9 or higher is recommended.
 Follow guides of your OS, use package manager to install gcc and g++ with the latest version.
 ## Windows system
 MinGW-64 is suggested on Windows system. Use 64-bit version!  
-> Go to *[MinGW-64 official website](http://mingw-w64.org/)* and redirect to *[MinGW-64 sourceforge page](https://sourceforge.net/projects/mingw-w64/)*.  
-> Go to files and scroll down to find the installer of the latest version named "x86_64-posix-seh".  
-> Unpack the downloded 7z file to any folder, remember the folder location.
+> Go to *[MinGW-64 official website](http://mingw-w64.org/)*, go to Donwloads/Pre-built Toolchains. 
+> Go search MinGW-W64-builds, and find go to its *[GitHub](https://github.com/niXman/mingw-builds-binaries/releases)* page.  
+> Find the one named "posix-seh", and download it.
+> Unpack the downloded file to any folder, remember the folder location.
 
 # Configure CB toolchain  
 Start CB and configure its toolchain exectuable. If you use Windows system, the location of unpacked MinGW-64 is required here.
